@@ -3,8 +3,8 @@
    The anon key is safe to expose publicly — RLS protects your data. */
 
 window.GW_CONFIG = {
-  SUPABASE_URL:      'https://noywfccvkfmvzpxsdaay.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_KUUB5SPHjyw2xO6BTSxPRQ_tLEOuh9A',
+  SUPABASE_URL:      'https://holbnnafhossonakogwa.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_hLarhYnRq5iUHdqiKVYpmg_NiOpZXey',
 
   BUCKET:      'article-thumbnails',
   PUBLIC_BASE: '/articles/',     // public article URL prefix
