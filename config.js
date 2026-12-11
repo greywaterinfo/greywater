@@ -4,7 +4,7 @@
 
 window.GW_CONFIG = {
   SUPABASE_URL:      'https://noywfccvkfmvzpxsdaay.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_XDE6dTx1AMYRgiTkS94zpw_Oxp-e-am',
+  SUPABASE_ANON_KEY: 'sb_publishable_KUUB5SPHjyw2xO6BTSxPRQ_tLEOuh9A',
 
   BUCKET:      'article-thumbnails',
   PUBLIC_BASE: '/articles/',     // public article URL prefix
