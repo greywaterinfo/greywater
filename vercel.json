@@ -54,24 +54,14 @@
       "permanent": true
     },
     {
-      "source": "/articles/greywater-composition-characteristics",
-      "destination": "/greywater-composition-characteristics",
-      "permanent": true
-    },
-    {
-      "source": "/articles/sources-of-greywater",
-      "destination": "/sources-of-greywater",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
       "source": "/greywater-composition-characteristics",
-      "destination": "/articles/greywater-composition-characteristics.html"
+      "destination": "/articles/greywater-composition-characteristics",
+      "permanent": true
     },
     {
       "source": "/sources-of-greywater",
-      "destination": "/articles/sources-of-greywater.html"
+      "destination": "/articles/sources-of-greywater",
+      "permanent": true
     }
   ]
 }
