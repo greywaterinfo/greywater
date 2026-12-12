@@ -52,16 +52,6 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
-    },
-    {
-      "source": "/greywater-composition-characteristics",
-      "destination": "/articles/greywater-composition-characteristics",
-      "permanent": true
-    },
-    {
-      "source": "/sources-of-greywater",
-      "destination": "/articles/sources-of-greywater",
-      "permanent": true
     }
   ]
 }
