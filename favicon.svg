@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title desc">
+  <title id="title">Greywater Info</title>
+  <desc id="desc">The Greywater Info menu logo: a small teal droplet nested inside a white droplet on a teal gradient rounded square.</desc>
+  <defs>
+    <linearGradient id="brandBackground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12a08f"/>
+      <stop offset="1" stop-color="#075e58"/>
+    </linearGradient>
+  </defs>
+  <rect width="24" height="24" rx="7" fill="url(#brandBackground)"/>
+  <!-- Exact nested-drop mark from the site's navigation logo -->
+  <path fill="#fff" d="M12 2.2s7 7.6 7 12.2a7 7 0 0 1-14 0C5 9.8 12 2.2 12 2.2z"/>
+  <path fill="#0e7c74" opacity=".38" d="M12 8.4s3.6 4 3.6 6.3a3.6 3.6 0 0 1-7.2 0C8.4 12.4 12 8.4 12 8.4z"/>
+</svg>
