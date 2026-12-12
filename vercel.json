@@ -1,0 +1,77 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-forwarded-proto",
+          "value": "http"
+        }
+      ],
+      "destination": "https://www.greywaterinfo.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "greywaterinfo.com"
+        }
+      ],
+      "destination": "https://www.greywaterinfo.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/articles/greywater-composition-characteristics",
+      "destination": "/greywater-composition-characteristics",
+      "permanent": true
+    },
+    {
+      "source": "/articles/sources-of-greywater",
+      "destination": "/sources-of-greywater",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/greywater-composition-characteristics",
+      "destination": "/articles/greywater-composition-characteristics.html"
+    },
+    {
+      "source": "/sources-of-greywater",
+      "destination": "/articles/sources-of-greywater.html"
+    }
+  ]
+}
