@@ -177,23 +177,13 @@ p{margin:0}
 .prose ul li{position:relative;padding-left:32px;color:var(--ink-2)}
 .prose ul li::before{content:"";position:absolute;left:6px;top:11px;width:9px;height:9px;border-radius:3px;background:linear-gradient(140deg,#12a08f,#5fd4b4);transform:rotate(45deg)}
 
-/* ---------- Editorial illustration banners ---------- */
-.section-banner{
-  position:relative;display:block;
-  width:100%;aspect-ratio:1200 / 320;height:auto;
-  margin:22px 0 28px;overflow:hidden;
-  border-radius:20px;background:#0a3438;
-  box-shadow:0 12px 30px -18px rgba(10,31,36,.38);
-  isolation:isolate;
-  border:1px solid rgba(10,31,36,.06);
-}
+.section-banner{position:relative;display:block;width:100%;aspect-ratio:1200 / 320;height:auto;margin:22px 0 28px;overflow:hidden;border-radius:20px;background:#0a3438;box-shadow:0 12px 30px -18px rgba(10,31,36,.38);isolation:isolate;border:1px solid rgba(10,31,36,.06)}
 .section-banner svg{display:block;width:100%;height:100%;max-width:none;overflow:visible}
 .mobile-banner-svg{display:none!important}
 .composition-banner{background:#082a32}
 .physical-banner,.biological-banner{background:#e7f8f4}
 .chemical-banner{background:#092831}
 
-/* Keep banner visible independently of scroll-reveal observer */
 .js .section-banner.reveal{opacity:1!important;transform:none!important;visibility:visible!important}
 
 @media (max-width:760px){
@@ -202,7 +192,6 @@ p{margin:0}
   .section-banner > .mobile-banner-svg{display:block!important;width:100%;height:auto;max-width:720px;margin:0 auto;overflow:hidden}
 }
 
-/* Banner animation primitives */
 .float-particle{transform-box:fill-box;transform-origin:center;animation:particle-float 4.6s ease-in-out infinite alternate}
 .float-particle.slow{animation-duration:6.2s;animation-delay:-2s}
 .microbe-drift{transform-box:fill-box;transform-origin:center;animation:microbe-drift 5.5s ease-in-out infinite alternate}
@@ -280,8 +269,9 @@ p{margin:0}
 .section-head h2{font-size:clamp(26px,3.4vw,38px)}
 .grid{display:grid;gap:24px}
 .grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
 @media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:680px){.grid-3{grid-template-columns:1fr}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
 
 .post{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .32s cubic-bezier(.2,.7,.3,1),box-shadow .32s,border-color .32s}
 .post:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:#cde3de}
@@ -293,6 +283,13 @@ p{margin:0}
 .post-body p{font-size:14.5px;color:var(--muted);flex:1;line-height:1.62}
 .post-meta{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#8ba3a8;margin-top:6px;font-weight:600}
 .post-meta i{width:4px;height:4px;border-radius:50%;background:#c3d6d6;display:block}
+.post-tag{position:absolute;top:14px;left:14px;z-index:3;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.92);color:#0a2b32}
+
+/* Illustrated artwork thumbnail — matches homepage cards */
+.post-thumb.is-artwork{isolation:isolate}
+.post-thumb.is-artwork::after{z-index:2;pointer-events:none;opacity:.36;mix-blend-mode:screen}
+.post-thumb svg.post-art{position:absolute;inset:0;z-index:1;width:100%;height:100%;max-width:none;display:block;fill:none;stroke:none;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+.post:hover .post-thumb svg.post-art{transform:scale(1.035)}
 
 .cta-band{position:relative;overflow:hidden;color:#fff;border-radius:28px;padding:60px 52px;margin-top:90px;background:radial-gradient(700px 420px at 88% 0%, rgba(18,160,143,.55), transparent 62%),radial-gradient(500px 400px at 0% 100%, rgba(80,190,255,.22), transparent 62%),linear-gradient(158deg,#0a2b32,#04161c);display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
 @media (max-width:860px){.cta-band{grid-template-columns:1fr;padding:40px 26px;gap:28px}}
@@ -333,10 +330,6 @@ p{margin:0}
 }
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
-
-/* =========================================================
-   Responsive refinement — small screens and touch devices
-   ========================================================= */
 html{scroll-padding-top:82px}
 body{min-width:320px;overflow-x:hidden}
 .wrap{padding-left:clamp(15px,3.5vw,22px);padding-right:clamp(15px,3.5vw,22px)}
@@ -448,6 +441,7 @@ body{min-width:320px;overflow-x:hidden}
   .footer-grid{grid-template-columns:1fr;gap:26px}
   .footer-grid > div:first-child{grid-column:auto}
   .footer-bottom{display:grid;gap:13px}
+  .section-banner{width:calc(100% + 26px);margin-left:-13px;margin-right:-13px}
 }
 
 @media (max-width:360px){
@@ -469,12 +463,6 @@ body{min-width:320px;overflow-x:hidden}
 @media (prefers-reduced-motion:reduce){
   .section-banner .float-particle,.section-banner .microbe-drift,.section-banner .pulse-ring,.section-banner .moving-dash{animation:none!important}
 }
-
-
-@media (max-width:420px){
-  .section-banner{width:calc(100% + 26px);margin-left:-13px;margin-right:-13px}
-}
-
 </style>
 </head>
 <body id="top">
@@ -606,7 +594,7 @@ body{min-width:320px;overflow-x:hidden}
           <g class="float-particle slow" fill="#ffd992"><circle cx="362" cy="242" r="3"></circle><circle cx="780" cy="88" r="3"></circle><circle cx="775" cy="256" r="2.5"></circle></g>
           <path class="moving-dash" d="M430 155C500 70 665 65 745 155" fill="none" stroke="#fff" stroke-dasharray="2 12" stroke-linecap="round" stroke-width="2"></path>
         </svg>
-      
+
         <svg class="mobile-banner-svg" viewBox="0 0 720 760" role="img" aria-labelledby="compMobileTitle compMobileDesc" xmlns="http://www.w3.org/2000/svg">
           <title id="compMobileTitle">Main constituent groups in greywater — mobile illustration</title>
           <desc id="compMobileDesc">The full heading and explanation appear first, followed by an animated water droplet and five readable constituent-group labels.</desc>
@@ -634,7 +622,8 @@ body{min-width:320px;overflow-x:hidden}
             <g><rect x="368" y="558" width="320" height="88" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#b9f7e8" stroke-opacity=".35"/><circle cx="395" cy="590" r="8" fill="#ffd48a"/><text x="416" y="592" fill="#e4fff7" font-size="24" font-weight="800">SURFACTANTS</text><text x="416" y="620" fill="#a9d8cf" font-size="20">Surface-active compounds</text></g>
             <g><rect x="32" y="658" width="656" height="78" rx="17" fill="#ffffff" fill-opacity=".09" stroke="#b9f7e8" stroke-opacity=".35"/><circle cx="59" cy="690" r="8" fill="#8fe3ff"/><text x="80" y="690" fill="#e4fff7" font-size="24" font-weight="800">NUTRIENTS + MICROBES</text><text x="80" y="718" fill="#a9d8cf" font-size="20">Nitrogen, phosphorus, organisms</text></g>
           </g>
-        </svg></figure>
+        </svg>
+      </figure>
 
       <p>
         The composition of greywater includes several groups of physical, chemical, and biological
@@ -765,7 +754,7 @@ body{min-width:320px;overflow-x:hidden}
           <g fill="#164a4a" font-family="system-ui,sans-serif" font-size="14" font-weight="750"><text x="500" y="306">SUSPENDED PARTICLES</text><text x="746" y="258">TEMPERATURE</text><text x="895" y="161">TURBIDITY</text><text x="1020" y="220">TDS / EC</text></g>
           <path class="moving-dash" d="M670 155h57M825 213h47M970 177h33" stroke="#4fa99b" stroke-dasharray="5 7" stroke-width="2"></path>
         </svg>
-      
+
         <svg class="mobile-banner-svg" viewBox="0 0 720 660" role="img" aria-labelledby="physMobileTitle physMobileDesc" xmlns="http://www.w3.org/2000/svg">
           <title id="physMobileTitle">Physical characteristics of greywater — mobile illustration</title>
           <desc id="physMobileDesc">The heading and explanation appear above a sample cylinder, thermometer and turbidity symbol, followed by four labelled physical measurements.</desc>
@@ -779,7 +768,8 @@ body{min-width:320px;overflow-x:hidden}
           <g transform="translate(170 245)" fill="none" stroke="#0e7c74" stroke-linecap="round" stroke-width="5"><path d="M0 0v94a25 25 0 1 0 44 0V0a22 22 0 0 0-44 0z" fill="#fff" fill-opacity=".55"/><path d="M22 38v82" stroke="#ef9d62" stroke-width="10"/><circle cx="22" cy="121" r="17" fill="#ef9d62" stroke="none"/><path d="M53 23h15M53 50h11M53 77h15" stroke-width="2.5"/></g>
           <g transform="translate(485 275)" fill="none" stroke="#0e7c74" stroke-width="3"><circle cx="48" cy="48" r="43" opacity=".28"/><path d="M48 6v84M6 48h84M18 18l60 60M78 18L18 78" opacity=".35"/><circle class="pulse-ring" cx="48" cy="48" r="17" stroke="#12a08f"/><circle cx="48" cy="48" r="5" fill="#12a08f" stroke="none"/></g>
           <g font-family="system-ui,sans-serif"><g><rect x="32" y="452" width="320" height="82" rx="16" fill="#fff" fill-opacity=".66" stroke="#a8d8cf"/><text x="55" y="487" fill="#164a4a" font-size="25" font-weight="800">SUSPENDED PARTICLES</text><text x="55" y="515" fill="#527775" font-size="20">Solids carried in the sample</text></g><g><rect x="368" y="452" width="320" height="82" rx="16" fill="#fff" fill-opacity=".66" stroke="#a8d8cf"/><text x="391" y="487" fill="#164a4a" font-size="25" font-weight="800">TEMPERATURE</text><text x="391" y="515" fill="#527775" font-size="20">Thermal condition</text></g><g><rect x="32" y="548" width="320" height="82" rx="16" fill="#fff" fill-opacity=".66" stroke="#a8d8cf"/><text x="55" y="583" fill="#164a4a" font-size="25" font-weight="800">TURBIDITY</text><text x="55" y="611" fill="#527775" font-size="20">Cloudiness of the sample</text></g><g><rect x="368" y="548" width="320" height="82" rx="16" fill="#fff" fill-opacity=".66" stroke="#a8d8cf"/><text x="391" y="583" fill="#164a4a" font-size="25" font-weight="800">TDS / EC</text><text x="391" y="611" fill="#527775" font-size="20">Dissolved solids and conductivity</text></g></g>
-        </svg></figure>
+        </svg>
+      </figure>
 
       <p>
         Physical characteristics describe the measurable and observable properties of greywater.
@@ -927,7 +917,7 @@ body{min-width:320px;overflow-x:hidden}
           <g fill="#c9f6ec" font-family="system-ui,sans-serif" font-size="13" font-weight="800"><text x="915" y="158">pH</text><text x="915" y="190">BOD · COD</text><text x="915" y="222">NITROGEN · PHOSPHORUS</text><text x="915" y="254">SURFACTANTS · IONS</text></g>
           <g class="float-particle" fill="#8fe3ff"><circle cx="865" cy="74" r="3"></circle><circle cx="850" cy="250" r="4"></circle><circle cx="840" cy="60" r="2.5"></circle></g>
         </svg>
-      
+
         <svg class="mobile-banner-svg" viewBox="0 0 720 690" role="img" aria-labelledby="chemMobileTitle chemMobileDesc" xmlns="http://www.w3.org/2000/svg">
           <title id="chemMobileTitle">Chemical characteristics of greywater — mobile illustration</title>
           <desc id="chemMobileDesc">The full heading and introductory wording appear first, followed by a pH scale, a connected molecular illustration and four clearly labelled chemical indicators.</desc>
@@ -942,7 +932,8 @@ body{min-width:320px;overflow-x:hidden}
           <g fill="url(#chemMMolecule)"><circle cx="206" cy="386" r="17"/><circle cx="278" cy="344" r="14"/><circle cx="350" cy="386" r="17"/><circle cx="422" cy="344" r="14"/><circle cx="494" cy="386" r="17"/><circle cx="278" cy="428" r="14"/><circle cx="350" cy="470" r="17"/><circle cx="422" cy="428" r="14"/></g>
           <g fill="#0d4546" font-family="system-ui,sans-serif" font-size="14" font-weight="800" text-anchor="middle"><text x="206" y="391">Na</text><text x="350" y="391">Ca</text><text x="494" y="391">Cl</text><text x="350" y="475">P</text></g>
           <g font-family="system-ui,sans-serif"><g><rect x="32" y="520" width="320" height="72" rx="16" fill="#fff" fill-opacity=".09" stroke="#b7eee0" stroke-opacity=".38"/><text x="58" y="565" fill="#c9f6ec" font-size="27" font-weight="800">pH</text></g><g><rect x="368" y="520" width="320" height="72" rx="16" fill="#fff" fill-opacity=".09" stroke="#b7eee0" stroke-opacity=".38"/><text x="394" y="565" fill="#c9f6ec" font-size="27" font-weight="800">BOD · COD</text></g><g><rect x="32" y="606" width="320" height="72" rx="16" fill="#fff" fill-opacity=".09" stroke="#b7eee0" stroke-opacity=".38"/><text x="58" y="651" fill="#c9f6ec" font-size="23" font-weight="800">NITROGEN · PHOSPHORUS</text></g><g><rect x="368" y="606" width="320" height="72" rx="16" fill="#fff" fill-opacity=".09" stroke="#b7eee0" stroke-opacity=".38"/><text x="394" y="651" fill="#c9f6ec" font-size="23" font-weight="800">SURFACTANTS · IONS</text></g></g>
-        </svg></figure>
+        </svg>
+      </figure>
 
       <p>
         Chemical characteristics describe the substances and compounds present in the sample and
@@ -1123,7 +1114,7 @@ body{min-width:320px;overflow-x:hidden}
           <g fill="#164a4a" font-family="system-ui,sans-serif" font-size="13" font-weight="800"><text x="525" y="275">BACTERIA</text><text x="675" y="275">COLIFORMS</text><text x="895" y="245">MICROBIAL INDICATORS</text></g>
           <path class="moving-dash" d="M570 246H650M735 246H850" stroke="#4fa99b" stroke-dasharray="5 7" stroke-width="2"></path>
         </svg>
-      
+
         <svg class="mobile-banner-svg" viewBox="0 0 720 620" role="img" aria-labelledby="bioMobileTitle bioMobileDesc" xmlns="http://www.w3.org/2000/svg">
           <title id="bioMobileTitle">Biological characteristics of greywater — mobile illustration</title>
           <desc id="bioMobileDesc">The heading and explanatory wording appear first, above an animated microscopic illustration and three microbial indicator labels.</desc>
@@ -1139,7 +1130,8 @@ body{min-width:320px;overflow-x:hidden}
           <g fill="none" stroke="#4d9f94" opacity=".62" stroke-width="3"><circle cx="590" cy="315" r="65"/><circle class="moving-dash" cx="590" cy="315" r="48" stroke-dasharray="5 9"/><circle cx="590" cy="315" r="25"/></g>
           <g class="float-particle" fill="#0e7c74"><circle cx="565" cy="300" r="6"/><circle cx="610" cy="330" r="5"/><circle cx="595" cy="285" r="4"/><circle cx="570" cy="345" r="3"/></g>
           <g font-family="system-ui,sans-serif"><g><rect x="32" y="450" width="208" height="105" rx="18" fill="#fff" fill-opacity=".7" stroke="#a8d8cf"/><text x="136" y="510" text-anchor="middle" fill="#164a4a" font-size="24" font-weight="800">BACTERIA</text></g><g><rect x="256" y="450" width="208" height="105" rx="18" fill="#fff" fill-opacity=".7" stroke="#a8d8cf"/><text x="360" y="510" text-anchor="middle" fill="#164a4a" font-size="24" font-weight="800">COLIFORMS</text></g><g><rect x="480" y="450" width="208" height="105" rx="18" fill="#fff" fill-opacity=".7" stroke="#a8d8cf"/><text x="584" y="492" text-anchor="middle" fill="#164a4a" font-size="20" font-weight="800">MICROBIAL</text><text x="584" y="520" text-anchor="middle" fill="#164a4a" font-size="20" font-weight="800">INDICATORS</text></g></g>
-        </svg></figure>
+        </svg>
+      </figure>
 
       <p>
         Biological characteristics describe the microorganisms and microbial indicators found in
@@ -1558,10 +1550,93 @@ body{min-width:320px;overflow-x:hidden}
       <h2>Related guides</h2>
     </div>
 
-    <div class="grid grid-3">
+    <div class="grid grid-2">
+
       <a class="post reveal" href="/sources-of-greywater">
-        <div class="post-thumb">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6.5 7 6.5 11.3a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg>
+        <div class="post-thumb is-artwork">
+          <span class="post-tag">Sources</span>
+          <svg class="post-art" viewBox="0 0 640 360" role="img" aria-label="Illustration of a shower, bathroom basin and washing machine sending used water into a shared reuse stream." xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="srcBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#082c38"/>
+                <stop offset=".55" stop-color="#087b79"/>
+                <stop offset="1" stop-color="#073944"/>
+              </linearGradient>
+              <linearGradient id="srcTile" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#eafff9" stop-opacity=".17"/>
+                <stop offset="1" stop-color="#d8fff5" stop-opacity=".07"/>
+              </linearGradient>
+              <linearGradient id="srcWater" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#b9fff0"/>
+                <stop offset="1" stop-color="#74cfff"/>
+              </linearGradient>
+              <filter id="srcGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="18"/>
+              </filter>
+            </defs>
+            <rect width="640" height="360" fill="url(#srcBg)"/>
+            <path d="M0 278c105-39 164 25 274-1s213-45 366-4v87H0Z" fill="#041f2c" opacity=".42"/>
+            <circle cx="318" cy="264" r="92" fill="#60e6cb" opacity=".18" filter="url(#srcGlow)"/>
+            <circle cx="535" cy="44" r="105" fill="#91e9ff" opacity=".1"/>
+            <g fill="none" stroke="#d6fff7" stroke-opacity=".09" stroke-width="1">
+              <path d="M0 60h640M0 100h640M0 140h640M0 180h640"/>
+              <path d="M70 0v235M170 0v235M270 0v235M370 0v235M470 0v235M570 0v235"/>
+            </g>
+
+            <g transform="translate(38 52)">
+              <rect width="174" height="168" rx="20" fill="url(#srcTile)" stroke="#e4fff9" stroke-opacity=".38" stroke-width="1.5"/>
+              <circle cx="87" cy="65" r="43" fill="#cffff4" fill-opacity=".1"/>
+              <g fill="none" stroke="#eafff9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M55 49v-9c0-10 8-18 18-18h26c11 0 20 9 20 20v4"/>
+                <path d="M107 46h16c8 0 14 6 14 14v4"/>
+                <path d="M110 64l-5 8m18-8-5 10m18-8-5 8" stroke="#a9f7e6" stroke-width="3.5"/>
+              </g>
+              <g fill="#b7fff0"><circle cx="105" cy="87" r="3.5"/><circle cx="124" cy="94" r="2.7"/><circle cx="88" cy="99" r="2.7"/></g>
+              <text x="87" y="143" fill="#effffb" font-size="13" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="1.7">SHOWER</text>
+            </g>
+
+            <g transform="translate(233 52)">
+              <rect width="174" height="168" rx="20" fill="url(#srcTile)" stroke="#e4fff9" stroke-opacity=".38" stroke-width="1.5"/>
+              <circle cx="87" cy="65" r="43" fill="#cffff4" fill-opacity=".1"/>
+              <g fill="none" stroke="#eafff9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M52 56h17V43c0-9 7-16 16-16h13"/>
+                <path d="M98 27h17c9 0 16 7 16 16v13"/>
+                <path d="M65 57h68l-8 24c-2 7-8 11-15 11H88c-7 0-13-4-15-11Z"/>
+                <path d="M116 56v-8" stroke="#a9f7e6"/>
+              </g>
+              <path d="M88 101c-5 7-8 11-8 16a8 8 0 0 0 16 0c0-5-3-9-8-16Z" fill="url(#srcWater)"/>
+              <text x="87" y="143" fill="#effffb" font-size="13" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="1.7">BATHROOM</text>
+            </g>
+
+            <g transform="translate(428 52)">
+              <rect width="174" height="168" rx="20" fill="url(#srcTile)" stroke="#e4fff9" stroke-opacity=".38" stroke-width="1.5"/>
+              <circle cx="87" cy="65" r="43" fill="#cffff4" fill-opacity=".1"/>
+              <rect x="57" y="27" width="60" height="76" rx="10" fill="none" stroke="#eafff9" stroke-width="5"/>
+              <path d="M58 44h58" stroke="#eafff9" stroke-width="4"/>
+              <circle cx="87" cy="72" r="20" fill="none" stroke="#a9f7e6" stroke-width="4.5"/>
+              <circle cx="87" cy="72" r="9" fill="#a9f7e6" fill-opacity=".3" stroke="#dffff8" stroke-width="2"/>
+              <circle cx="105" cy="35" r="3" fill="#b7fff0"/>
+              <text x="87" y="143" fill="#effffb" font-size="13" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="1.7">LAUNDRY</text>
+            </g>
+
+            <g fill="none" stroke="#a9f7e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M125 222v24c0 15 25 21 65 21h86c22 0 30 11 44 24"/>
+              <path d="M320 222v69"/>
+              <path d="M515 222v24c0 15-25 21-65 21h-86c-22 0-30 11-44 24"/>
+            </g>
+            <g fill="#bffff1">
+              <circle cx="125" cy="247" r="4"/><circle cx="320" cy="259" r="4"/><circle cx="515" cy="247" r="4"/>
+            </g>
+            <g transform="translate(320 302)">
+              <circle r="31" fill="#bffff1" fill-opacity=".13" stroke="#cffff4" stroke-opacity=".55" stroke-width="1.5"/>
+              <path d="M0-18c-7 11-13 17-13 25a13 13 0 0 0 26 0C13-1 7-7 0-18Z" fill="url(#srcWater)"/>
+              <path d="M-4 8c2 4 5 6 9 6" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <g fill="#d8fff5" opacity=".8">
+              <circle cx="48" cy="27" r="3"/><circle cx="594" cy="26" r="4"/><circle cx="614" cy="250" r="2.5"/>
+              <circle cx="35" cy="298" r="3"/><circle cx="576" cy="322" r="3.5"/>
+            </g>
+          </svg>
         </div>
         <div class="post-body">
           <h3>Sources of greywater: where it comes from</h3>
@@ -1570,27 +1645,71 @@ body{min-width:320px;overflow-x:hidden}
         </div>
       </a>
 
-      <a class="post reveal" href="/articles/diy-laundry-to-garden" style="--d:.07s">
-        <div class="post-thumb">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="12" cy="14" r="4"/><path d="M7 7h3"/></svg>
+      <a class="post reveal" href="https://www.greywaterinfo.com" style="--d:.07s">
+        <div class="post-thumb is-artwork">
+          <span class="post-tag">Start here</span>
+          <svg class="post-art" viewBox="0 0 640 360" role="img" aria-label="Greywater Info brand droplet with concentric rings and the GREYWATER INFO wordmark." xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="homeBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#082c38"/>
+                <stop offset=".55" stop-color="#0a6b62"/>
+                <stop offset="1" stop-color="#082c38"/>
+              </linearGradient>
+              <linearGradient id="homeDrop" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#d7fff4"/>
+                <stop offset=".5" stop-color="#74dfcb"/>
+                <stop offset="1" stop-color="#26988d"/>
+              </linearGradient>
+              <filter id="homeGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="22"/>
+              </filter>
+            </defs>
+            <rect width="640" height="360" fill="url(#homeBg)"/>
+            <g opacity=".06" stroke="#d9fff7" stroke-width="1" fill="none">
+              <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+              <path d="M60 0v360M160 0v360M260 0v360M360 0v360M460 0v360M560 0v360"/>
+            </g>
+            <circle cx="320" cy="170" r="130" fill="#5fe2c5" opacity=".22" filter="url(#homeGlow)"/>
+            <circle cx="540" cy="60" r="100" fill="#8fe3ff" opacity=".12"/>
+            <circle cx="100" cy="310" r="80" fill="#7de5c4" opacity=".1"/>
+
+            <g fill="none" stroke="#b9f7e8" stroke-width="1.6" opacity=".45">
+              <circle cx="320" cy="170" r="118" stroke-dasharray="3 10"/>
+              <circle cx="320" cy="170" r="88"/>
+              <circle cx="320" cy="170" r="58" stroke-dasharray="4 6"/>
+            </g>
+
+            <path d="M320 82c0 0-56 64-56 104a56 56 0 0 0 112 0c0-40-56-104-56-104z" fill="url(#homeDrop)" stroke="#e4fff7" stroke-width="2.5"/>
+            <path d="M298 178c5-15 14-30 22-40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".62"/>
+            <path d="M286 202c4 13 15 22 29 22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+
+            <g class="float-particle" fill="#b9f7e8">
+              <circle cx="265" cy="200" r="4"/>
+              <circle cx="365" cy="188" r="3"/>
+              <circle cx="312" cy="228" r="3.5"/>
+            </g>
+            <g class="float-particle slow" fill="#ffd48a">
+              <circle cx="285" cy="148" r="3"/>
+              <circle cx="352" cy="218" r="2.5"/>
+            </g>
+            <g class="float-particle" fill="#8fe3ff">
+              <circle cx="238" cy="128" r="3"/>
+              <circle cx="400" cy="162" r="4"/>
+              <circle cx="410" cy="252" r="2.5"/>
+              <circle cx="228" cy="272" r="3"/>
+            </g>
+
+            <text x="320" y="312" fill="#eafff9" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="4" text-anchor="middle">GREYWATER INFO</text>
+            <text x="320" y="336" fill="#b5d8d3" font-family="system-ui,sans-serif" font-size="11" letter-spacing="3" text-anchor="middle">START HERE</text>
+          </svg>
         </div>
         <div class="post-body">
-          <h3>Build a laundry-to-garden system in a weekend</h3>
-          <p>Parts list, slope calculations and the three mistakes that flood your yard.</p>
-          <div class="post-meta"><span>18 min read</span><i></i><span>Intermediate</span></div>
+          <h3>Greywater Info: the complete introduction</h3>
+          <p>Systems, costs, safety rules and savings — start with the main guide and interactive calculator.</p>
+          <div class="post-meta"><span>Full guide</span><i></i><span>Beginner</span></div>
         </div>
       </a>
 
-      <a class="post reveal" href="/articles/soap-and-plants" style="--d:.14s">
-        <div class="post-thumb">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4c0 9-6 13-12 13H5c0-8 6-13 12-13h3z"/><path d="M5 20c2-6 6-9 11-11"/></svg>
-        </div>
-        <div class="post-body">
-          <h3>Which soaps and detergents are safe for greywater?</h3>
-          <p>Boron, salt and chlorine explained — plus product types that protect your soil.</p>
-          <div class="post-meta"><span>9 min read</span><i></i><span>Essential</span></div>
-        </div>
-      </a>
     </div>
 
     <div class="cta-band reveal">
@@ -1635,15 +1754,9 @@ body{min-width:320px;overflow-x:hidden}
           we help you choose one that fits your home, your climate and your budget.
         </p>
         <div class="socials">
-          <a href="#" aria-label="Pinterest">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.8 0 1.2.6 1.2 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.1-3.8-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.5.7 2 .2.2.2.3.1.6l-.2.9c-.1.3-.3.4-.6.2-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.6-6.1 7.2-6.1 3.8 0 6.6 2.7 6.6 6.2 0 4-2.4 7-6 7-1.2 0-2.3-.6-2.7-1.4l-.7 2.7c-.3 1-1 2.2-1.5 3A10 10 0 1 0 12 2z"/></svg>
-          </a>
-          <a href="#" aria-label="YouTube">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3.4-.4-5a3 3 0 0 0-2.1-2.1C18.8 4.5 12 4.5 12 4.5s-6.8 0-8.5.4A3 3 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a3 3 0 0 0 2.1 2.1c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a3 3 0 0 0 2.1-2.1c.4-1.6.4-5 .4-5zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg>
-          </a>
-          <a href="#" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.8s0 3.5-.1 4.8c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.5 2.2 15.1 2.2 12s0-3.5.1-4.8c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.3a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 10.7a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm6.8-11a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg>
-          </a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.8 0 1.2.6 1.2 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.1-3.8-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.5.7 2 .2.2.2.3.1.6l-.2.9c-.1.3-.3.4-.6.2-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.6-6.1 7.2-6.1 3.8 0 6.6 2.7 6.6 6.2 0 4-2.4 7-6 7-1.2 0-2.3-.6-2.7-1.4l-.7 2.7c-.3 1-1 2.2-1.5 3A10 10 0 1 0 12 2z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3.4-.4-5a3 3 0 0 0-2.1-2.1C18.8 4.5 12 4.5 12 4.5s-6.8 0-8.5.4A3 3 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a3 3 0 0 0 2.1 2.1c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a3 3 0 0 0 2.1-2.1c.4-1.6.4-5 .4-5zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.8s0 3.5-.1 4.8c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.5 2.2 15.1 2.2 12s0-3.5.1-4.8c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.3a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 10.7a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm6.8-11a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></a>
         </div>
       </div>
 
@@ -1671,11 +1784,11 @@ body{min-width:320px;overflow-x:hidden}
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="/about.html">About us</a></li>
-          <li><a href="/contact.html">Contact</a></li>
-          <li><a href="/editorial-policy.html">Editorial policy</a></li>
-          <li><a href="/privacy.html">Privacy policy</a></li>
-          <li><a href="/terms.html">Terms of use</a></li>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/editorial-policy/">Editorial policy</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
         </ul>
       </div>
     </div>
@@ -1683,10 +1796,9 @@ body{min-width:320px;overflow-x:hidden}
     <div class="footer-bottom">
       <p>&copy; <span id="year">2026</span> Greywater Info. All rights reserved.</p>
       <nav aria-label="Legal">
-        <a href="/privacy.html">Privacy</a>
-        <a href="/terms.html">Terms</a>
-        <a href="/cookies.html">Cookies</a>
-        <a href="/sitemap.xml">Sitemap</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/cookies/">Cookies</a>
       </nav>
     </div>
   </div>
@@ -1723,7 +1835,6 @@ body{min-width:320px;overflow-x:hidden}
   window.addEventListener('resize', updateProgress);
   updateProgress();
 
-  /* Scroll reveal (safe for tall elements) */
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var items = document.querySelectorAll('.reveal');
   var showAll = function () { items.forEach(function (el) { el.classList.add('in'); }); };
@@ -1750,7 +1861,6 @@ body{min-width:320px;overflow-x:hidden}
     });
   }
 
-  /* TOC active heading highlight */
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll('#tocList a'));
   var headings = tocLinks.map(function (link) {
     return document.querySelector(link.getAttribute('href'));
