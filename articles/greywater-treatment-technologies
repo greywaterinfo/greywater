@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MJ6CQSGH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Greywater Treatment Technologies: How Each Method Works</title>
+<meta name="description" content="Learn how greywater treatment technologies work, from filtration and wetlands to membrane bioreactors and disinfection, with sourced performance notes." />
+<meta name="theme-color" content="#08242b" />
+<link rel="canonical" href="https://www.greywaterinfo.com/articles/greywater-treatment-technologies" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Greywater Info" />
+<meta property="og:title" content="Greywater Treatment Technologies: How Each Method Works" />
+<meta property="og:description" content="Learn how greywater treatment technologies work, from filtration and wetlands to membrane bioreactors and disinfection, with sourced performance notes." />
+<meta property="og:url" content="https://www.greywaterinfo.com/articles/greywater-treatment-technologies" />
+<meta property="article:published_time" content="2026-12-19" />
+<meta property="article:modified_time" content="2026-12-19" />
+<meta property="article:section" content="Greywater Treatment Technologies" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Greywater Treatment Technologies" />
+<meta name="twitter:description" content="How greywater is cleaned: filtration, biological treatment, membranes, wetlands and disinfection, explained." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2312a08f'/%3E%3Cstop offset='100%25' stop-color='%23075e58'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='24' height='24' rx='7.5' fill='url(%23bg)'/%3E%3Cpath fill='%23ffffff' d='M12 4.2s5 5.4 5 8.7a5 5 0 0 1-10 0C7 9.6 12 4.2 12 4.2z'/%3E%3Cpath fill='%230e7c74' opacity='.38' d='M12 8.6s2.6 2.9 2.6 4.6a2.6 2.6 0 0 1-5.2 0C9.4 11.5 12 8.6 12 8.6z'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2312a08f'/%3E%3Cstop offset='100%25' stop-color='%23075e58'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' fill='url(%23bg)'/%3E%3Cg transform='translate(45 45) scale(3.75)'%3E%3Cpath fill='%23ffffff' d='M12 2.2s7 7.6 7 12.2a7 7 0 0 1-14 0C5 9.8 12 2.2 12 2.2z'/%3E%3Cpath fill='%230e7c74' opacity='.38' d='M12 8.4s3.6 4 3.6 6.3a3.6 3.6 0 0 1-7.2 0C8.4 12.4 12 8.4 12 8.4z'/%3E%3C/g%3E%3C/svg%3E" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Greywater Treatment Technologies: A Complete Guide",
+  "description": "Explore greywater treatment technologies, including physical, chemical and biological methods, constructed wetlands, membrane bioreactors, membrane filtration and disinfection.",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "articleSection": "Greywater Treatment Technologies",
+  "inLanguage": "en",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.greywaterinfo.com/articles/greywater-treatment-technologies" },
+  "author": { "@type": "Organization", "name": "Greywater Info Editorial Team", "url": "https://www.greywaterinfo.com/about.html" },
+  "publisher": { "@type": "Organization", "name": "Greywater Info", "url": "https://www.greywaterinfo.com/" }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Is one treatment technology best for all greywater?","acceptedAnswer":{"@type":"Answer","text":"No. The most suitable technology depends on the intended reuse, available space, energy access, maintenance capacity, and the characteristics of the greywater itself."}},
+    {"@type":"Question","name":"Can greywater be treated without disinfection?","acceptedAnswer":{"@type":"Answer","text":"Some treatment steps reduce microorganisms, but reviews generally indicate that disinfection is needed for many reuse applications. Whether it is required depends on the intended use and applicable guidelines."}},
+    {"@type":"Question","name":"Are constructed wetlands enough on their own?","acceptedAnswer":{"@type":"Answer","text":"Wetlands can remove much of the organic matter and suspended solids, but studies indicate they may not consistently meet microbiological standards without a disinfection step."}}
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.greywaterinfo.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Greywater Treatment Technologies", "item": "https://www.greywaterinfo.com/articles" },
+    { "@type": "ListItem", "position": 3, "name": "Greywater Treatment Technologies", "item": "https://www.greywaterinfo.com/articles/greywater-treatment-technologies" }
+  ]
+}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+
+<style>
+:root{
+  --ink:#0a1f24; --ink-2:#203c43; --muted:#5c737a; --line:#e3eaea;
+  --bg:#ffffff; --bg-2:#f4f9f8; --teal:#0e7c74; --teal-d:#0a5f59;
+  --teal-l:#12a08f; --mint:#5fd4b4; --aqua:#8fe3ff; --radius:18px;
+  --shadow-sm:0 1px 2px rgba(10,31,36,.06), 0 4px 14px rgba(10,31,36,.05);
+  --shadow-md:0 14px 34px -14px rgba(10,31,36,.22);
+  --shadow-lg:0 40px 90px -35px rgba(10,31,36,.45);
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:110px}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.14;letter-spacing:-.025em;font-weight:800}
+p{margin:0}
+::selection{background:#bff0e3;color:#04302c}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:120;background:linear-gradient(90deg,#12a08f,#5fd4b4);box-shadow:0 0 12px rgba(18,160,143,.6);transition:width .1s linear}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;letter-spacing:-.01em;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .25s cubic-bezier(.2,.7,.3,1), box-shadow .25s, background .25s, color .25s, border-color .25s}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-primary{background:linear-gradient(135deg,#12a08f,#0a6b64);color:#fff;box-shadow:0 14px 28px -12px rgba(14,124,116,.9)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 22px 38px -14px rgba(14,124,116,.95)}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-outline:hover{border-color:#bfd8d3;box-shadow:var(--shadow-sm);transform:translateY(-2px)}
+.btn-sm{padding:11px 20px;font-size:14px}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid rgba(18,160,143,.45);outline-offset:3px;border-radius:12px}
+
+.site-header{position:sticky;top:0;z-index:80;background:rgba(255,255,255,.88);backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);border-bottom:1px solid rgba(10,31,36,.07);transition:box-shadow .35s, background .35s}
+.site-header.scrolled{box-shadow:0 12px 34px -22px rgba(10,31,36,.6);background:rgba(255,255,255,.96)}
+.header-inner{position:relative;display:flex;align-items:center;gap:18px;height:74px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:-.03em;margin-right:auto}
+.brand-mark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:none;background:linear-gradient(140deg,#12a08f,#075e58);box-shadow:0 8px 18px -8px rgba(14,124,116,.9)}
+.brand-mark svg{width:21px;height:21px}
+.brand span.accent{color:var(--teal);font-weight:600}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a.navlink{padding:10px 14px;border-radius:10px;font-size:14.5px;font-weight:650;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a.navlink:hover{background:var(--bg-2);color:var(--teal)}
+.nav .btn{margin-left:10px}
+.nav-toggle{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;cursor:pointer}
+.burger svg{width:20px;height:20px;stroke:var(--ink);stroke-width:2;fill:none;stroke-linecap:round}
+@media (max-width:940px){
+  .burger{display:flex}
+  .nav{position:absolute;top:calc(100% + 1px);left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;background:#fff;border-bottom:1px solid var(--line);padding:12px 18px 22px;box-shadow:0 24px 40px -26px rgba(10,31,36,.55)}
+  .nav-toggle:checked ~ .nav{display:flex}
+  .nav a.navlink{padding:13px 12px;font-size:15.5px}
+  .nav .btn{margin:10px 0 0;width:100%}
+}
+
+.article-hero{position:relative;overflow:hidden;color:#fff;padding:54px 0 108px;background:radial-gradient(860px 480px at 84% 0%, rgba(18,160,143,.42), transparent 62%),radial-gradient(640px 460px at 2% 100%, rgba(80,190,255,.20), transparent 62%),linear-gradient(158deg,#0a2b32 0%, #061c23 52%, #04141a 100%)}
+.article-hero::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);background-size:66px 66px;-webkit-mask-image:radial-gradient(circle at 50% 10%, #000 0%, transparent 72%);mask-image:radial-gradient(circle at 50% 10%, #000 0%, transparent 72%)}
+.article-hero .wrap{position:relative;z-index:3}
+.breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:13px;color:#8fb2b6;margin-bottom:26px}
+.breadcrumbs a{color:#b8d3d4;transition:color .2s}
+.breadcrumbs a:hover{color:#7ff0cd}
+.breadcrumbs svg{width:13px;height:13px;stroke:#5d8185;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.cat-pill{display:inline-flex;align-items:center;gap:9px;padding:7px 16px 7px 9px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#cfeae4;margin-bottom:24px;backdrop-filter:blur(8px)}
+.cat-pill .dot{width:8px;height:8px;border-radius:50%;background:#5fd4b4;flex:none;box-shadow:0 0 0 4px rgba(95,212,180,.2);animation:headerPulse 2.4s ease-in-out infinite}
+@keyframes headerPulse{0%,100%{box-shadow:0 0 0 4px rgba(95,212,180,.2)}50%{box-shadow:0 0 0 8px rgba(95,212,180,.06)}}
+.article-hero h1{font-size:clamp(30px,4.7vw,54px);letter-spacing:-.035em;line-height:1.07;max-width:920px}
+.article-hero h1 .grad{background:linear-gradient(100deg,#8fe3ff 0%,#5fd4b4 55%,#c3f7e4 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.article-dek{margin-top:22px;font-size:17.5px;line-height:1.68;color:#b8d3d4;max-width:760px}
+.article-meta{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.11);font-size:13.5px;color:#9dc0c2}
+.article-meta .meta-item{display:inline-flex;align-items:center;gap:9px}
+.article-meta svg{width:16px;height:16px;stroke:#5fd4b4;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.article-meta .avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;background:linear-gradient(140deg,#12a08f,#075e58);font-weight:800;font-size:12.5px;color:#fff;letter-spacing:.02em}
+
+.article-shell{position:relative;z-index:5;margin-top:-58px;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:52px;align-items:start}
+@media (max-width:1060px){.article-shell{grid-template-columns:1fr;gap:36px;margin-top:-46px}}
+
+.article-card{background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow-lg);padding:52px 56px 60px}
+@media (max-width:760px){.article-card{padding:32px 22px 40px;border-radius:20px}}
+
+.prose{font-size:17.5px;line-height:1.78;color:var(--ink-2)}
+.prose > * + *{margin-top:22px}
+.prose > p:first-of-type{font-size:19px;line-height:1.72;color:var(--ink-2)}
+.prose > p:first-of-type::first-letter{float:left;font-size:64px;line-height:.86;font-weight:800;color:var(--teal);padding:6px 12px 0 0;letter-spacing:-.04em}
+.prose h2{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em;line-height:1.18;margin-top:56px;padding-top:8px;color:var(--ink);scroll-margin-top:110px}
+.prose h2::after{content:"";display:block;width:44px;height:3px;border-radius:3px;margin-top:16px;background:linear-gradient(90deg,#12a08f,#5fd4b4)}
+.prose h3{font-size:clamp(18px,2.2vw,21px);letter-spacing:-.02em;margin-top:34px;color:var(--ink);scroll-margin-top:110px}
+.prose h2 + *{margin-top:26px}
+.prose h3 + *{margin-top:14px}
+.prose p{color:var(--ink-2);text-align:justify;text-justify:inter-word}
+.prose strong{font-weight:750;color:var(--ink)}
+
+.prose ul,.prose ol{padding-left:0;margin-left:0;list-style:none;display:grid;gap:12px}
+.prose ul li{position:relative;padding-left:32px;color:var(--ink-2)}
+.prose ul li::before{content:"";position:absolute;left:6px;top:11px;width:9px;height:9px;border-radius:3px;background:linear-gradient(140deg,#12a08f,#5fd4b4);transform:rotate(45deg)}
+
+.section-banner{position:relative;display:block;width:100%;aspect-ratio:1200 / 320;height:auto;margin:22px 0 28px;overflow:hidden;border-radius:20px;background:#0a3438;box-shadow:0 12px 30px -18px rgba(10,31,36,.38);isolation:isolate;border:1px solid rgba(10,31,36,.06)}
+.section-banner svg{display:block;width:100%;height:100%;max-width:none;overflow:visible}
+.mobile-banner-svg{display:none!important}
+.composition-banner{background:#082a32}
+.physical-banner,.biological-banner{background:#e7f8f4}
+.chemical-banner{background:#092831}
+
+.js .section-banner.reveal{opacity:1!important;transform:none!important;visibility:visible!important}
+
+@media (max-width:760px){
+  .section-banner{display:block;height:auto;aspect-ratio:auto;margin:17px 0 21px;border-radius:15px}
+  .section-banner > svg:not(.mobile-banner-svg){display:none!important}
+  .section-banner > .mobile-banner-svg{display:block!important;width:100%;height:auto;max-width:720px;margin:0 auto;overflow:hidden}
+}
+
+.float-particle{transform-box:fill-box;transform-origin:center;animation:particle-float 4.6s ease-in-out infinite alternate}
+.float-particle.slow{animation-duration:6.2s;animation-delay:-2s}
+.microbe-drift{transform-box:fill-box;transform-origin:center;animation:microbe-drift 5.5s ease-in-out infinite alternate}
+.microbe-drift.slow{animation-duration:7s;animation-delay:-2.3s}
+.pulse-ring{transform-box:fill-box;transform-origin:center;animation:ring-pulse 3.4s ease-out infinite}
+.moving-dash{animation:dash-flow 12s linear infinite}
+
+@keyframes particle-float{0%{transform:translate3d(0,4px,0)}100%{transform:translate3d(0,-8px,0)}}
+@keyframes microbe-drift{0%{translate:0 0;rotate:-2deg}100%{translate:7px -8px;rotate:2deg}}
+@keyframes ring-pulse{0%{opacity:.85;scale:.82}70%,100%{opacity:0;scale:1.55}}
+@keyframes dash-flow{to{stroke-dashoffset:-120}}
+
+@media (prefers-reduced-motion:reduce){
+  .float-particle,.microbe-drift,.pulse-ring,.moving-dash,.cat-pill .dot{animation:none!important}
+}
+
+.callout{border-radius:18px;padding:24px 26px;border:1px solid #f0e2c8;background:linear-gradient(160deg,#fdf8ee,#faf1de);display:flex;gap:16px;align-items:flex-start}
+.callout .ico{width:38px;height:38px;border-radius:12px;flex:none;display:grid;place-items:center;background:#fff;box-shadow:0 4px 12px rgba(146,110,30,.14)}
+.callout .ico svg{width:19px;height:19px;stroke:#a97a12;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.callout p{margin:0;font-size:15.5px;line-height:1.68;color:#6b5423}
+.callout strong{color:#4a3a13}
+
+.table-wrap{margin-top:28px;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);background:#fff}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.prose table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.prose thead th{text-align:left;padding:16px 22px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#0a4a44;background:linear-gradient(180deg,#eaf8f4,#dff2ec);border-bottom:1px solid #cde8e1;white-space:nowrap}
+.prose tbody td{padding:15px 22px;border-bottom:1px solid #eef4f3;color:var(--ink-2);vertical-align:top;line-height:1.6}
+.prose tbody tr:last-child td{border-bottom:0}
+.prose tbody tr:nth-child(even){background:#fafcfc}
+.prose tbody tr:hover{background:#f2fbf8}
+.prose tbody td:first-child{font-weight:650;color:var(--ink)}
+
+.faq{margin-top:34px;display:grid;gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 24px;transition:box-shadow .25s,border-color .25s}
+.faq details[open]{box-shadow:var(--shadow-sm);border-color:#cde3de;background:#fdfefe}
+.faq summary{list-style:none;cursor:pointer;padding:21px 42px 21px 0;position:relative;font-weight:700;font-size:16.5px;letter-spacing:-.015em;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:0;top:25px;width:11px;height:11px;border-right:2.4px solid var(--teal);border-bottom:2.4px solid var(--teal);transform:rotate(45deg);transition:transform .3s;border-radius:1px}
+.faq details[open] summary::after{transform:rotate(-135deg);top:29px}
+.faq .answer{padding-bottom:23px;color:var(--muted);font-size:15.5px;line-height:1.72;margin-top:-6px}
+
+.article-footer{margin-top:52px;padding-top:34px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.share{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.share span{font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.share a{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--bg-2);border:1px solid var(--line);transition:background .2s,transform .2s,border-color .2s}
+.share a:hover{background:#eafaf6;border-color:#bfe6dc;transform:translateY(-2px)}
+.share svg{width:16px;height:16px;fill:var(--ink-2);transition:fill .2s}
+.share a:hover svg{fill:var(--teal)}
+
+.author-box{display:flex;gap:16px;align-items:flex-start;margin-top:34px;padding:26px;border-radius:18px;background:var(--bg-2);border:1px solid var(--line)}
+.author-box .avatar-lg{width:52px;height:52px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(140deg,#12a08f,#075e58);color:#fff;font-weight:800;font-size:16px;letter-spacing:.02em;box-shadow:0 10px 22px -12px rgba(14,124,116,.9)}
+.author-box h4{font-size:15.5px;margin-bottom:6px}
+.author-box p{font-size:14.5px;color:var(--muted);line-height:1.65;margin:0}
+
+.toc{position:sticky;top:104px;align-self:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow-sm)}
+.toc h2{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+.toc h2 svg{width:14px;height:14px;stroke:var(--teal);fill:none;stroke-width:2.2;stroke-linecap:round}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;counter-reset:toc}
+.toc li{counter-increment:toc}
+.toc a{display:flex;gap:11px;padding:9px 11px;border-radius:10px;font-size:13.8px;line-height:1.45;color:var(--ink-2);font-weight:600;transition:background .2s,color .2s}
+.toc a::before{content:counter(toc);font-size:11px;font-weight:800;color:#9db8b8;min-width:16px;padding-top:2px;flex:none;font-variant-numeric:tabular-nums}
+.toc a:hover{background:var(--bg-2);color:var(--teal)}
+.toc a.active{background:#e9f8f4;color:var(--teal-d)}
+.toc a.active::before{color:var(--teal)}
+.toc-cta{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.toc-cta p{font-size:13px;color:var(--muted);line-height:1.55;margin-bottom:14px}
+.toc-cta .btn{width:100%;font-size:14px;padding:12px 18px}
+@media (max-width:1060px){.toc{position:static;order:2}}
+
+.related{padding:96px 0 0}
+.section-head{max-width:700px;margin:0 auto 46px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+.eyebrow::before{content:"";width:26px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--teal),var(--mint))}
+.section-head .eyebrow{justify-content:center}
+.section-head h2{font-size:clamp(26px,3.4vw,38px)}
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.post{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .32s cubic-bezier(.2,.7,.3,1),box-shadow .32s,border-color .32s}
+.post:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:#cde3de}
+.post-thumb{position:relative;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden;background:linear-gradient(140deg,#0a2b32,#0e7c74)}
+.post-thumb::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 30% 20%, rgba(95,212,180,.55), transparent 55%),radial-gradient(circle at 80% 90%, rgba(143,227,255,.35), transparent 55%)}
+.post-thumb svg{width:60px;height:60px;stroke:rgba(255,255,255,.85);stroke-width:1.3;fill:none;position:relative;z-index:2;stroke-linecap:round;stroke-linejoin:round}
+.post-body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.post-body h3{font-size:17.5px;letter-spacing:-.02em;line-height:1.32}
+.post-body p{font-size:14.5px;color:var(--muted);flex:1;line-height:1.62}
+.post-meta{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#8ba3a8;margin-top:6px;font-weight:600}
+.post-meta i{width:4px;height:4px;border-radius:50%;background:#c3d6d6;display:block}
+.post-tag{position:absolute;top:14px;left:14px;z-index:3;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.92);color:#0a2b32}
+
+/* Illustrated artwork thumbnail — matches homepage cards */
+.post-thumb.is-artwork{isolation:isolate}
+.post-thumb.is-artwork::after{z-index:2;pointer-events:none;opacity:.36;mix-blend-mode:screen}
+.post-thumb svg.post-art{position:absolute;inset:0;z-index:1;width:100%;height:100%;max-width:none;display:block;fill:none;stroke:none;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+.post:hover .post-thumb svg.post-art{transform:scale(1.035)}
+
+.cta-band{position:relative;overflow:hidden;color:#fff;border-radius:28px;padding:60px 52px;margin-top:90px;background:radial-gradient(700px 420px at 88% 0%, rgba(18,160,143,.55), transparent 62%),radial-gradient(500px 400px at 0% 100%, rgba(80,190,255,.22), transparent 62%),linear-gradient(158deg,#0a2b32,#04161c);display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media (max-width:860px){.cta-band{grid-template-columns:1fr;padding:40px 26px;gap:28px}}
+.cta-band h2{font-size:clamp(25px,3.2vw,36px);letter-spacing:-.03em}
+.cta-band p{color:#a9c6c8;font-size:16px;margin-top:14px;max-width:460px}
+.cta-form{display:flex;gap:10px;flex-wrap:wrap}
+.cta-form input[type="email"]{flex:1;min-width:210px;padding:15px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;font-size:15px;backdrop-filter:blur(8px)}
+.cta-form input[type="email"]::placeholder{color:#8fb2b6}
+.cta-form input[type="email"]:focus{outline:none;border-color:#5fd4b4;background:rgba(255,255,255,.14)}
+.cta-fine{font-size:12px;color:#7d9ea2;margin-top:14px}
+
+.site-footer{background:#04161c;color:#9fb8bb;padding:72px 0 0;margin-top:96px}
+.footer-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:44px;padding-bottom:56px}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;gap:38px}}
+@media (max-width:540px){.footer-grid{grid-template-columns:1fr}}
+.footer-brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:18px;color:#fff;letter-spacing:-.03em;margin-bottom:16px}
+.footer-brand .brand-mark{box-shadow:none}
+.footer-about{font-size:14px;line-height:1.7;max-width:320px;color:#8ba8ab}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);transition:background .22s,transform .22s,border-color .22s}
+.socials a:hover{background:rgba(95,212,180,.16);border-color:rgba(95,212,180,.4);transform:translateY(-2px)}
+.socials svg{width:17px;height:17px;fill:#9fb8bb;transition:fill .22s}
+.socials a:hover svg{fill:#5fd4b4}
+.footer-col h4{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#fff;margin-bottom:18px;font-weight:800}
+.footer-col ul{list-style:none;padding:0;margin:0;display:grid;gap:11px}
+.footer-col a{font-size:14px;color:#8ba8ab;transition:color .2s}
+.footer-col a:hover{color:#5fd4b4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:26px 0 34px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;font-size:13px;color:#6f8d90}
+.footer-bottom nav{display:flex;flex-wrap:wrap;gap:20px}
+.footer-bottom a:hover{color:#5fd4b4}
+
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+html{scroll-padding-top:82px}
+body{min-width:320px;overflow-x:hidden}
+.wrap{padding-left:clamp(15px,3.5vw,22px);padding-right:clamp(15px,3.5vw,22px)}
+.article-card,.toc,.post,.cta-band,.callout,.author-box{min-width:0}
+.prose p,.prose li,.article-dek,.post-body p,.footer-about{overflow-wrap:break-word}
+.prose img,.prose video,.prose iframe{max-width:100%}
+
+@media (max-width:940px){
+  .header-inner{height:68px;gap:12px}
+  .brand{font-size:clamp(16px,2.8vw,19px);gap:9px}
+  .brand-mark{width:36px;height:36px;border-radius:11px}
+  .nav{left:0;right:0;max-height:calc(100svh - 76px);overflow-y:auto;border-radius:0 0 16px 16px;padding:10px 16px 18px}
+  .nav a.navlink{min-height:46px;display:flex;align-items:center}
+  .nav .btn{min-height:46px}
+  .nav-toggle:focus-visible + .burger{outline:3px solid rgba(18,160,143,.48);outline-offset:3px}
+}
+
+@media (max-width:760px){
+  .article-hero{padding:30px 0 88px}
+  .breadcrumbs{gap:6px;font-size:11.5px;line-height:1.5;margin-bottom:20px}
+  .breadcrumbs svg{width:11px;height:11px}
+  .cat-pill{font-size:11px;padding:7px 12px 7px 9px;margin-bottom:18px}
+  .article-hero h1{font-size:clamp(29px,7.6vw,42px);line-height:1.09;max-width:100%;letter-spacing:-.04em;overflow-wrap:normal}
+  .article-dek{margin-top:17px;font-size:15.5px;line-height:1.65;max-width:100%}
+  .article-meta{display:grid;grid-template-columns:1fr 1fr;gap:13px 12px;margin-top:24px;padding-top:20px;font-size:12px;line-height:1.45}
+  .article-meta .meta-item{min-width:0;align-items:center;gap:7px}
+  .article-meta .meta-item:first-child{grid-column:1/-1}
+  .article-meta .avatar{width:31px;height:31px;font-size:11px}
+  .article-shell{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:-48px}
+  .article-card{padding:27px 18px 34px;border-radius:19px}
+  .prose{font-size:16px;line-height:1.75}
+  .prose > * + *{margin-top:18px}
+  .prose > p:first-of-type{font-size:17px;line-height:1.72}
+  .prose > p:first-of-type::first-letter{font-size:49px;padding:5px 9px 0 0}
+  .prose h2{font-size:clamp(23px,6.3vw,29px);line-height:1.2;margin-top:42px;padding-top:4px;scroll-margin-top:84px;overflow-wrap:anywhere}
+  .prose h2::after{margin-top:12px}
+  .prose h3{font-size:clamp(18px,4.9vw,20px);line-height:1.3;margin-top:27px;scroll-margin-top:84px}
+  .prose h2 + *{margin-top:20px}
+  .prose h3 + *{margin-top:12px}
+  .prose ul,.prose ol{gap:10px}
+  .prose ul li{padding-left:26px}
+  .prose ul li::before{left:4px;top:10px;width:8px;height:8px}
+  .section-banner{border-radius:14px;box-shadow:0 9px 22px -16px rgba(10,31,36,.4)}
+  .section-banner > svg:not(.mobile-banner-svg){display:none!important}
+  .section-banner > .mobile-banner-svg{display:block!important;width:100%;height:auto;max-width:720px;margin:0 auto;overflow:hidden}
+  .callout{padding:18px 16px;gap:12px;border-radius:15px}
+  .callout .ico{width:34px;height:34px}
+  .callout p{font-size:14.5px;line-height:1.65}
+  .table-wrap{margin-top:20px;border-radius:13px}
+  .table-scroll{max-width:100%;overscroll-behavior-x:contain}
+  .prose table{font-size:13.5px;min-width:540px}
+  .prose thead th{padding:13px 15px;font-size:10.5px}
+  .prose tbody td{padding:12px 15px}
+  .faq{margin-top:26px;gap:10px}
+  .faq details{padding:0 15px;border-radius:13px}
+  .faq summary{padding:17px 34px 17px 0;font-size:15px;line-height:1.45}
+  .faq summary::after{top:21px;width:9px;height:9px}
+  .faq details[open] summary::after{top:25px}
+  .faq .answer{font-size:14px;line-height:1.7;padding-bottom:17px}
+  .article-footer{margin-top:36px;padding-top:25px;gap:18px;align-items:flex-start}
+  .share{gap:8px}
+  .share span{width:100%;font-size:11px}
+  .share a{width:40px;height:40px}
+  .article-footer > .btn{min-height:42px}
+  .author-box{padding:18px;gap:12px;border-radius:15px}
+  .author-box .avatar-lg{width:43px;height:43px;font-size:14px}
+  .author-box h4{font-size:14.5px}
+  .author-box p{font-size:13.5px}
+  .toc{padding:20px;border-radius:16px}
+  .toc ol{grid-template-columns:1fr 1fr;column-gap:8px}
+  .toc a{font-size:12.5px;padding:9px 7px;gap:7px}
+  .toc-cta{margin-top:16px;padding-top:16px}
+  .toc-cta .btn{min-height:44px}
+  .related{padding-top:60px}
+  .section-head{margin-bottom:28px}
+  .section-head h2{font-size:clamp(25px,6.5vw,33px)}
+  .grid{gap:15px}
+  .post{border-radius:16px}
+  .post-body{padding:19px;gap:9px}
+  .post-body h3{font-size:16.5px}
+  .cta-band{margin-top:54px;padding:28px 19px;border-radius:19px;gap:21px}
+  .cta-band h2{font-size:clamp(24px,6vw,31px);line-height:1.18}
+  .cta-band p{font-size:14.5px;line-height:1.65}
+  .cta-form{display:grid;grid-template-columns:1fr;gap:10px;width:100%}
+  .cta-form input[type="email"]{width:100%;min-width:0;min-height:48px;padding:13px 17px;border-radius:13px}
+  .cta-form .btn{width:100%;min-height:48px;border-radius:13px}
+  .cta-fine{font-size:11.5px;line-height:1.55}
+  .site-footer{padding-top:50px;margin-top:64px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px;padding-bottom:38px}
+  .footer-grid > div:first-child{grid-column:1/-1}
+  .footer-about{max-width:440px}
+  .footer-bottom{padding:20px 0 26px;font-size:12px;align-items:flex-start}
+  .footer-bottom nav{gap:12px 16px}
+  .btn{min-height:44px;white-space:normal;text-align:center}
+}
+
+@media (max-width:420px){
+  .wrap{padding-left:15px;padding-right:15px}
+  .header-inner{height:64px}
+  .brand{font-size:16px;gap:8px}
+  .brand-mark{width:33px;height:33px;border-radius:10px}
+  .burger{width:41px;height:41px}
+  .article-hero{padding-top:24px;padding-bottom:80px}
+  .article-hero h1{font-size:clamp(28px,8.2vw,34px)}
+  .article-meta{font-size:11.5px;gap:11px 8px}
+  .article-card{padding:24px 15px 30px}
+  .toc{padding:17px}
+  .toc ol{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .footer-grid > div:first-child{grid-column:auto}
+  .footer-bottom{display:grid;gap:13px}
+  .section-banner{width:calc(100% + 26px);margin-left:-13px;margin-right:-13px}
+}
+
+@media (max-width:360px){
+  .article-meta{grid-template-columns:1fr}
+  .article-meta .meta-item:first-child{grid-column:auto}
+  .article-meta .meta-item{font-size:11.5px}
+  .article-card{padding-left:13px;padding-right:13px}
+  .prose{font-size:15.5px}
+  .prose h2{font-size:23px}
+  .prose h3{font-size:18px}
+}
+
+@media (max-width:760px) and (orientation:landscape){
+  .article-hero{padding-top:22px;padding-bottom:72px}
+  .article-meta{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .article-meta .meta-item:first-child{grid-column:auto}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .section-banner .float-particle,.section-banner .microbe-drift,.section-banner .pulse-ring,.section-banner .moving-dash{animation:none!important}
+}
+.toc{max-height:calc(100vh - 124px);overflow-y:auto;overscroll-behavior:contain}
+</style>
+</head>
+<body id="top">
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Greywater Info home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="#fff" d="M12 2.2s7 7.6 7 12.2a7 7 0 0 1-14 0C5 9.8 12 2.2 12 2.2z"/>
+          <path fill="#0e7c74" opacity=".38" d="M12 8.4s3.6 4 3.6 6.3a3.6 3.6 0 0 1-7.2 0C8.4 12.4 12 8.4 12 8.4z"/>
+        </svg>
+      </span>
+      <span>Greywater<span class="accent">Info</span></span>
+    </a>
+    <input type="checkbox" id="navToggle" class="nav-toggle" aria-label="Toggle main navigation" />
+    <label for="navToggle" class="burger" aria-label="Toggle navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </label>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="navlink" href="/#what">Greywater</a>
+      <a class="navlink" href="/#benefits">Benefits</a>
+      <a class="navlink" href="/#how">How it works</a>
+      <a class="navlink" href="/#calculator">Calculator</a>
+      <a class="navlink" href="/articles">Articles</a>
+      <a class="btn btn-primary btn-sm" href="/#newsletter">Free starter guide</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="article-hero">
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      <a href="/articles">Greywater Treatment</a>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      <span style="color:#e9f7f4">Treatment Technologies</span>
+    </nav>
+
+    <span class="cat-pill"><span class="dot"></span>Greywater Treatment Technologies</span>
+
+    <h1>Greywater Treatment Technologies: A <span class="grad">Complete Guide</span></h1>
+
+    <p class="article-dek">
+      How is greywater actually cleaned? This guide explains the physical, chemical and biological
+      methods used to treat greywater, how each one works, and how they are combined into systems
+      that produce water fit for reuse.
+    </p>
+
+    <div class="article-meta">
+      <span class="meta-item"><span class="avatar">GW</span>Greywater Info Editorial Team</span>
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+        Updated 19 December 2026
+      </span>
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        12 min read
+      </span>
+      <span class="meta-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M4 9h16M9 5v14"/></svg>
+        Reviewed for technical accuracy
+      </span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap article-shell">
+
+  <article class="article-card">
+    <div class="prose">
+
+      <h2 id="introduction">Introduction</h2>
+
+      <p>
+        Greywater treatment technologies are the physical, chemical and biological methods used to
+        remove pollutants from wastewater produced by showers, bathtubs, bathroom sinks and washing
+        machines, so that it can be reused. The level of treatment determines what the water can
+        safely be used for, from garden irrigation to toilet flushing.
+      </p>
+
+      <p>
+        This guide explains the main technology types, how each works in general terms, and how
+        they are combined into treatment trains. It does not cover how to assess water quality,
+        identify greywater sources, or design and maintain a specific system. For those topics, see
+        <a href="https://www.greywaterinfo.com/articles/greywater-quality-assessment">greywater quality assessment</a>
+        and <a href="https://www.greywaterinfo.com/articles/sources-of-greywater">sources of greywater</a>.
+      </p>
+
+      <h2 id="grouping">1. How Treatment Technologies Are Grouped</h2>
+
+      <figure aria-label="Illustration: Core approaches" class="section-banner grouping-banner">
+<svg aria-labelledby="grpT grpD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="grpT">Core approaches</title><desc id="grpD">Overview of greywater treatment groups from a 2023 comprehensive review.</desc><defs><linearGradient id="grpBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="grpDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="grpGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#grpBg)"/><rect width="1200" height="320" fill="url(#grpGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">TREATMENT OVERVIEW</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Core approaches</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Physical, chemical, biological and membrane groups</text>
+<rect x="54" y="168" width="202" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">REVIEW ARTICLE · 2023</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Source: Springer, Int. J. Environ. Sci. Technol., 2023</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="632" cy="107" r="4" fill="#8fe3ff"/>
+<text x="648" y="112" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Physical, chemical and biological are the core groups</text>
+<circle cx="632" cy="153" r="4" fill="#8fe3ff"/>
+<text x="648" y="158" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Advanced: membranes, electrocoagulation, wetlands, solar</text>
+<circle cx="632" cy="199" r="4" fill="#8fe3ff"/>
+<text x="648" y="204" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Most systems combine several groups</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 540" role="img" aria-labelledby="grpMT grpMD" xmlns="http://www.w3.org/2000/svg">
+<title id="grpMT">Core approaches — mobile illustration</title><desc id="grpMD">Overview of greywater treatment groups from a 2023 comprehensive review.</desc><defs><linearGradient id="grpmBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="grpmDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="grpmGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="540" fill="url(#grpmBg)"/><rect width="720" height="540" fill="url(#grpmGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">TREATMENT OVERVIEW</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Core approaches</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Physical, chemical, biological and membrane groups</text>
+<rect x="42" y="176" width="223" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">REVIEW ARTICLE · 2023</text>
+<rect x="32" y="250" width="656" height="220" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="68" cy="303" r="6" fill="#8fe3ff"/>
+<text x="88" y="311" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Physical, chemical and biological are the core groups</text>
+<circle cx="68" cy="369" r="6" fill="#8fe3ff"/>
+<text x="88" y="377" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Advanced: membranes, electrocoagulation, wetlands, solar</text>
+<circle cx="68" cy="435" r="6" fill="#8fe3ff"/>
+<text x="88" y="443" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Most systems combine several groups</text>
+<text x="42" y="512" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Source: Springer, Int. J. Environ. Sci. Technol., 2023</text>
+</svg>
+</figure>
+
+      <p>
+        Researchers commonly divide greywater treatment into three primary categories: physical,
+        chemical and biological. A 2023 comprehensive review in the <em>International Journal of
+        Environmental Science and Technology</em> uses this framework and adds more recent options,
+        including membrane processes, electrocoagulation, constructed wetlands and solar-based
+        approaches.<sup><a href="#ref-1">1</a></sup>
+      </p>
+
+      <p>
+        Most practical systems combine several of these categories rather than relying on one.
+        A single technology rarely removes every type of pollutant found in greywater.
+      </p>
+
+      <h2 id="physical">2. Physical Treatment</h2>
+
+      <figure aria-label="Illustration: Remove solids first" class="section-banner physical-banner">
+<svg aria-labelledby="phyT phyD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="phyT">Remove solids first</title><desc id="phyD">Physical treatment processes summarized from a government guide and a university overview.</desc><defs><linearGradient id="phyBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="phyDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="phyGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#phyBg)"/><rect width="1200" height="320" fill="url(#phyGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">PHYSICAL STEPS</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Remove solids first</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Screening, sedimentation and filtration</text>
+<rect x="54" y="168" width="250" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">GOVERNMENT GUIDE + OVERVIEW</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Source: Singapore PUB guide, 2014; WVU technical overview</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="632" cy="107" r="4" fill="#8fe3ff"/>
+<text x="648" y="112" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Sedimentation and coarse filtration are core processes</text>
+<circle cx="632" cy="153" r="4" fill="#8fe3ff"/>
+<text x="648" y="158" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Same minimum settling and filtration as blackwater</text>
+<circle cx="632" cy="199" r="4" fill="#8fe3ff"/>
+<text x="648" y="204" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Physical steps protect later stages from clogging</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 540" role="img" aria-labelledby="phyMT phyMD" xmlns="http://www.w3.org/2000/svg">
+<title id="phyMT">Remove solids first — mobile illustration</title><desc id="phyMD">Physical treatment processes summarized from a government guide and a university overview.</desc><defs><linearGradient id="phymBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="phymDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="phymGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="540" fill="url(#phymBg)"/><rect width="720" height="540" fill="url(#phymGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">PHYSICAL STEPS</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Remove solids first</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Screening, sedimentation and filtration</text>
+<rect x="42" y="176" width="277" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">GOVERNMENT GUIDE + OVERVIEW</text>
+<rect x="32" y="250" width="656" height="220" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="68" cy="303" r="6" fill="#8fe3ff"/>
+<text x="88" y="311" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Sedimentation and coarse filtration are core processes</text>
+<circle cx="68" cy="369" r="6" fill="#8fe3ff"/>
+<text x="88" y="377" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Same minimum settling and filtration as blackwater</text>
+<circle cx="68" cy="435" r="6" fill="#8fe3ff"/>
+<text x="88" y="443" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Physical steps protect later stages from clogging</text>
+<text x="42" y="512" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Source: Singapore PUB guide, 2014; WVU technical overview</text>
+</svg>
+</figure>
+
+      <p>
+        Physical treatment removes solids and particles through mechanical or gravity-based
+        processes. Screening removes hair, lint and other large debris. Sedimentation allows heavier
+        particles to settle. Filtration passes water through a medium, such as sand or a fine mesh,
+        to capture smaller particles.
+      </p>
+
+      <p>
+        Physical methods are usually the first step because they protect later stages from clogging.
+        A government technical guide from Singapore's national water agency lists sedimentation and
+        coarse filtration among the core processes used in greywater recycling.<sup><a href="#ref-7">7</a></sup>
+        Physical treatment alone removes suspended material but generally does not remove dissolved
+        pollutants or most microorganisms.
+      </p>
+
+      <p>
+        Greywater and blackwater share the same minimum processes of settling and filtration, which
+        is one reason basic physical treatment is considered the foundation of any reuse system.<sup><a href="#ref-6">6</a></sup>
+      </p>
+
+      <h2 id="chemical">3. Chemical Treatment</h2>
+
+      <figure aria-label="Illustration: Change how particles behave" class="section-banner chemical-banner">
+<svg aria-labelledby="chemT chemD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="chemT">Change how particles behave</title><desc id="chemD">Chemical treatment overview. No quantitative performance figures were verified for this section.</desc><defs><linearGradient id="chemBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="chemDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="chemGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#chemBg)"/><rect width="1200" height="320" fill="url(#chemGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">CHEMICAL STEPS</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Change how particles behave</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Coagulation and electrocoagulation</text>
+<rect x="54" y="168" width="258" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">REVIEW · NO VERIFIED FIGURES</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Source: Springer, Int. J. Environ. Sci. Technol., 2023</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="632" cy="107" r="4" fill="#8fe3ff"/>
+<text x="648" y="112" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Coagulation clumps small particles for removal</text>
+<circle cx="632" cy="153" r="4" fill="#8fe3ff"/>
+<text x="648" y="158" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Electrocoagulation releases agents using electric current</text>
+<circle cx="632" cy="199" r="4" fill="#8fe3ff"/>
+<text x="648" y="204" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Residual handling and dosing control need attention</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 540" role="img" aria-labelledby="chemMT chemMD" xmlns="http://www.w3.org/2000/svg">
+<title id="chemMT">Change how particles behave — mobile illustration</title><desc id="chemMD">Chemical treatment overview. No quantitative performance figures were verified for this section.</desc><defs><linearGradient id="chemmBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="chemmDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="chemmGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="540" fill="url(#chemmBg)"/><rect width="720" height="540" fill="url(#chemmGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">CHEMICAL STEPS</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Change how particles behave</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Coagulation and electrocoagulation</text>
+<rect x="42" y="176" width="286" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">REVIEW · NO VERIFIED FIGURES</text>
+<rect x="32" y="250" width="656" height="220" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="68" cy="303" r="6" fill="#8fe3ff"/>
+<text x="88" y="311" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Coagulation clumps small particles for removal</text>
+<circle cx="68" cy="369" r="6" fill="#8fe3ff"/>
+<text x="88" y="377" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Electrocoagulation releases agents using electric current</text>
+<circle cx="68" cy="435" r="6" fill="#8fe3ff"/>
+<text x="88" y="443" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Residual handling and dosing control need attention</text>
+<text x="42" y="512" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Source: Springer, Int. J. Environ. Sci. Technol., 2023</text>
+</svg>
+</figure>
+
+      <p>
+        Chemical treatment uses added or generated substances to change how pollutants behave.
+        Coagulation adds chemicals that cause small particles to clump together so they can be
+        separated. Electrocoagulation achieves a similar effect by using electric current to release
+        coagulating agents into the water.
+      </p>
+
+      <p>
+        Chemical steps can improve the removal of certain suspended and dissolved substances, but
+        they introduce their own considerations, including chemical handling, residual material and
+        careful dosing control.
+      </p>
+
+      <h2 id="biological">4. Biological Treatment</h2>
+
+      <figure aria-label="Illustration: Microbes break down organics" class="section-banner biological-banner">
+<svg aria-labelledby="bioT bioD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="bioT">Microbes break down organics</title><desc id="bioD">Bar chart of membrane bioreactor removal rates as reported in one review, with wetland findings.</desc><defs><linearGradient id="bioBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="bioDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="bioGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#bioBg)"/><rect width="1200" height="320" fill="url(#bioGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">BIOLOGICAL STEPS</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Microbes break down organics</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Constructed wetlands and membrane bioreactors</text>
+<rect x="54" y="168" width="218" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">CASE-STUDY + MBR REVIEW</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Sources: ITU MBR review; PMC case-study review of greywater wetlands</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2">REPORTED REMOVAL (OFTEN EXCEEDING)</text>
+<text x="626" y="123" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="700">COD</text>
+<rect x="740" y="110" width="330" height="18" rx="9" fill="#ffffff" fill-opacity=".12"/>
+<rect x="740" y="110" width="297.0" height="18" rx="9" fill="url(#bioDr)"/>
+<text x="1084" y="124" fill="#ffffff" font-family="system-ui,sans-serif" font-size="14" font-weight="800">&gt; 90%</text>
+<text x="626" y="169" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="700">TSS</text>
+<rect x="740" y="156" width="330" height="18" rx="9" fill="#ffffff" fill-opacity=".12"/>
+<rect x="740" y="156" width="313.5" height="18" rx="9" fill="url(#bioDr)"/>
+<text x="1084" y="170" fill="#ffffff" font-family="system-ui,sans-serif" font-size="14" font-weight="800">&gt; 95%</text>
+<text x="626" y="226" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="14" font-weight="400">Wetlands alone may not consistently meet microbial standards.</text>
+<text x="626" y="252" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="14" font-weight="400">Disinfection is often added after wetland treatment.</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 590" role="img" aria-labelledby="bioMT bioMD" xmlns="http://www.w3.org/2000/svg">
+<title id="bioMT">Microbes break down organics — mobile illustration</title><desc id="bioMD">Bar chart of membrane bioreactor removal rates as reported in one review, with wetland findings.</desc><defs><linearGradient id="biomBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="biomDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="biomGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="590" fill="url(#biomBg)"/><rect width="720" height="590" fill="url(#biomGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">BIOLOGICAL STEPS</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Microbes break down organics</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Constructed wetlands and membrane bioreactors</text>
+<rect x="42" y="176" width="241" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">CASE-STUDY + MBR REVIEW</text>
+<rect x="32" y="250" width="656" height="270" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2">REPORTED REMOVAL (OFTEN EXCEEDING)</text>
+<text x="60" y="314" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="700">COD  &gt; 90%</text>
+<rect x="60" y="326" width="600" height="18" rx="9" fill="#ffffff" fill-opacity=".12"/>
+<rect x="60" y="326" width="540.0" height="18" rx="9" fill="url(#biomDr)"/>
+<text x="60" y="384" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="700">TSS  &gt; 95%</text>
+<rect x="60" y="396" width="600" height="18" rx="9" fill="#ffffff" fill-opacity=".12"/>
+<rect x="60" y="396" width="570.0" height="18" rx="9" fill="url(#biomDr)"/>
+<text x="60" y="456" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="19" font-weight="400">Wetlands alone may not consistently meet microbial standards.</text>
+<text x="60" y="486" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="19" font-weight="400">Disinfection is often added after wetland treatment.</text>
+<text x="42" y="562" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Sources: ITU MBR review; PMC case-study review of greywater wetlands</text>
+</svg>
+</figure>
+
+      <p>
+        Biological treatment relies on microorganisms to break down organic matter. Two common
+        examples are constructed wetlands and membrane bioreactors.
+      </p>
+
+      <h3>4.1 Constructed Wetlands</h3>
+
+      <p>
+        Constructed wetlands use planted beds of gravel, sand or soil in which microorganisms and
+        plant roots work together as water flows through. Reviews describe them as relatively
+        low-energy options, particularly suited to decentralized settings.
+      </p>
+
+      <p>
+        However, a review of case studies found that wetlands do not always reliably meet
+        microbiological water quality standards, so they are often paired with a disinfection step.<sup><a href="#ref-5">5</a></sup>
+      </p>
+
+      <h3>4.2 Membrane Bioreactors</h3>
+
+      <p>
+        Membrane bioreactors (MBRs) combine biological treatment with membrane filtration. A
+        biological reactor breaks down organic material, and a membrane separates the treated water
+        from the biomass. One review reports that MBR systems often remove more than 90 percent of
+        chemical oxygen demand and more than 95 percent of total suspended solids, though results
+        depend on system design and operating conditions.<sup><a href="#ref-4">4</a></sup>
+      </p>
+
+      <h2 id="membrane">5. Membrane-Based Treatment</h2>
+
+      <figure aria-label="Illustration: Separation by pore size" class="section-banner membrane-banner">
+<svg aria-labelledby="memT memD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="memT">Separation by pore size</title><desc id="memD">Membrane process types and fouling considerations from a 2019 review.</desc><defs><linearGradient id="memBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="memDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="memGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#memBg)"/><rect width="1200" height="320" fill="url(#memGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">MEMBRANE SEPARATION</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Separation by pore size</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Fouling is the main operating challenge</text>
+<rect x="54" y="168" width="226" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">LITERATURE REVIEW · 2019</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Source: Wu (2019) membrane review, indexed via FAO AGRIS</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="632" cy="107" r="4" fill="#8fe3ff"/>
+<text x="648" y="112" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Pressure-driven, osmotic and hybrid membranes reviewed</text>
+<circle cx="632" cy="153" r="4" fill="#8fe3ff"/>
+<text x="648" y="158" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Membrane fouling is the main operating challenge</text>
+<circle cx="632" cy="199" r="4" fill="#8fe3ff"/>
+<text x="648" y="204" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Pre-treatment such as sedimentation reduces fouling</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 540" role="img" aria-labelledby="memMT memMD" xmlns="http://www.w3.org/2000/svg">
+<title id="memMT">Separation by pore size — mobile illustration</title><desc id="memMD">Membrane process types and fouling considerations from a 2019 review.</desc><defs><linearGradient id="memmBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="memmDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="memmGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="540" fill="url(#memmBg)"/><rect width="720" height="540" fill="url(#memmGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">MEMBRANE SEPARATION</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Separation by pore size</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Fouling is the main operating challenge</text>
+<rect x="42" y="176" width="250" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">LITERATURE REVIEW · 2019</text>
+<rect x="32" y="250" width="656" height="220" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="68" cy="303" r="6" fill="#8fe3ff"/>
+<text x="88" y="311" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Pressure-driven, osmotic and hybrid membranes reviewed</text>
+<circle cx="68" cy="369" r="6" fill="#8fe3ff"/>
+<text x="88" y="377" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Membrane fouling is the main operating challenge</text>
+<circle cx="68" cy="435" r="6" fill="#8fe3ff"/>
+<text x="88" y="443" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Pre-treatment such as sedimentation reduces fouling</text>
+<text x="42" y="512" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Source: Wu (2019) membrane review, indexed via FAO AGRIS</text>
+</svg>
+</figure>
+
+      <p>
+        Membrane processes use semi-permeable barriers to separate water from contaminants based on
+        pore size or other properties. Pressure-driven membranes, such as microfiltration,
+        ultrafiltration and nanofiltration, are the most widely studied in greywater applications.
+      </p>
+
+      <p>
+        A review of membrane-based greywater treatment notes that these systems can deliver
+        high-quality effluent, but they face membrane fouling, which reduces performance over time
+        and requires cleaning or pre-treatment.<sup><a href="#ref-3">3</a></sup> Sedimentation or fine
+        filtration is commonly used upstream to reduce this problem.
+      </p>
+
+      <h2 id="disinfection">6. Disinfection as a Final Step</h2>
+
+      <figure aria-label="Illustration: Reduce pathogens" class="section-banner disinfection-banner">
+<svg aria-labelledby="disT disD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="disT">Reduce pathogens</title><desc id="disD">Disinfection options and the effect of organic matter on chlorine demand.</desc><defs><linearGradient id="disBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="disDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="disGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#disBg)"/><rect width="1200" height="320" fill="url(#disGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">FINAL STEP</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Reduce pathogens</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Chlorination, ozonation and UV</text>
+<rect x="54" y="168" width="258" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">EXTENSION GUIDE + CASE STUDY</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Sources: NMSU Guide M-106; PMC case-study review</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="632" cy="107" r="4" fill="#8fe3ff"/>
+<text x="648" y="112" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Organic matter can use up chlorine before it disinfects</text>
+<circle cx="632" cy="153" r="4" fill="#8fe3ff"/>
+<text x="648" y="158" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Chlorine, ozone and UV all used for reuse water</text>
+<circle cx="632" cy="199" r="4" fill="#8fe3ff"/>
+<text x="648" y="204" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Disinfection often needed after wetlands or membranes</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 540" role="img" aria-labelledby="disMT disMD" xmlns="http://www.w3.org/2000/svg">
+<title id="disMT">Reduce pathogens — mobile illustration</title><desc id="disMD">Disinfection options and the effect of organic matter on chlorine demand.</desc><defs><linearGradient id="dismBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="dismDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="dismGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="540" fill="url(#dismBg)"/><rect width="720" height="540" fill="url(#dismGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">FINAL STEP</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Reduce pathogens</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Chlorination, ozonation and UV</text>
+<rect x="42" y="176" width="286" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">EXTENSION GUIDE + CASE STUDY</text>
+<rect x="32" y="250" width="656" height="220" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="68" cy="303" r="6" fill="#8fe3ff"/>
+<text x="88" y="311" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Organic matter can use up chlorine before it disinfects</text>
+<circle cx="68" cy="369" r="6" fill="#8fe3ff"/>
+<text x="88" y="377" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Chlorine, ozone and UV all used for reuse water</text>
+<circle cx="68" cy="435" r="6" fill="#8fe3ff"/>
+<text x="88" y="443" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Disinfection often needed after wetlands or membranes</text>
+<text x="42" y="512" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Sources: NMSU Guide M-106; PMC case-study review</text>
+</svg>
+</figure>
+
+      <p>
+        Many greywater reuse applications require disinfection to reduce pathogens. Common approaches
+        include chlorination, ozonation and ultraviolet (UV) radiation.
+      </p>
+
+      <p>
+        Organic material in greywater can react with chlorine, reducing the amount available to
+        disinfect the water, so the level of earlier treatment affects how much disinfectant is
+        needed.<sup><a href="#ref-8">8</a></sup> Reviews indicate that disinfection is often necessary after
+        wetlands or membranes, even when those steps remove most solids and organic matter.<sup><a href="#ref-2">2</a></sup>
+      </p>
+
+      <h2 id="trains">7. Combining Technologies into Treatment Trains</h2>
+
+      <figure aria-label="Illustration: Sequence the processes" class="section-banner trains-banner">
+<svg aria-labelledby="trnT trnD" preserveAspectRatio="xMidYMid meet" role="img" viewBox="0 0 1200 320" width="1200" height="320">
+<title id="trnT">Sequence the processes</title><desc id="trnD">Summary of a review comparing treatment trains and their performance.</desc><defs><linearGradient id="trnBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="trnDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="trnGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="320" fill="url(#trnBg)"/><rect width="1200" height="320" fill="url(#trnGrid)"/>
+<circle cx="1080" cy="35" r="180" fill="#8fe3ff" opacity=".07"/><circle cx="610" cy="325" r="220" fill="#7de5c4" opacity=".08"/>
+<text x="54" y="66" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="3.5">TREATMENT TRAIN</text>
+<text x="54" y="112" fill="#ffffff" font-family="system-ui,sans-serif" font-size="31" font-weight="800">Sequence the processes</text>
+<text x="54" y="148" fill="#c9e8e3" font-family="system-ui,sans-serif" font-size="16" font-weight="400">Early steps protect later stages</text>
+<rect x="54" y="168" width="242" height="28" rx="14" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="71" y="187" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="1.2">LITERATURE REVIEW · PUBMED</text>
+<text x="54" y="290" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="12" font-weight="400">Source: PubMed record 23397178 (greywater treatment review)</text>
+<rect x="600" y="40" width="540" height="250" rx="18" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="626" y="74" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="12" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="632" cy="107" r="4" fill="#8fe3ff"/>
+<text x="648" y="112" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">About 22 treatment systems compared in one review</text>
+<circle cx="632" cy="153" r="4" fill="#8fe3ff"/>
+<text x="648" y="158" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Anaerobic then aerobic plus disinfection suggested</text>
+<circle cx="632" cy="199" r="4" fill="#8fe3ff"/>
+<text x="648" y="204" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="15" font-weight="400">Wetlands and filtration performed well overall</text>
+<circle class="float-particle" cx="1120" cy="60" r="4" fill="#8fe3ff"/><circle class="float-particle slow" cx="580" cy="300" r="3" fill="#ffd992"/>
+</svg>
+<svg class="mobile-banner-svg" viewBox="0 0 720 540" role="img" aria-labelledby="trnMT trnMD" xmlns="http://www.w3.org/2000/svg">
+<title id="trnMT">Sequence the processes — mobile illustration</title><desc id="trnMD">Summary of a review comparing treatment trains and their performance.</desc><defs><linearGradient id="trnmBg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#082a32"/><stop offset=".55" stop-color="#0b514d"/><stop offset="1" stop-color="#11796e"/></linearGradient><linearGradient id="trnmDr" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d9fff4"/><stop offset=".52" stop-color="#74dfcb"/><stop offset="1" stop-color="#36a99c"/></linearGradient><pattern id="trnmGrid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#e4fff7" stroke-opacity=".055"/></pattern></defs>
+<rect width="720" height="540" fill="url(#trnmBg)"/><rect width="720" height="540" fill="url(#trnmGrid)"/>
+<text x="42" y="62" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="3">TREATMENT TRAIN</text>
+<text x="42" y="116" fill="#ffffff" font-family="system-ui,sans-serif" font-size="44" font-weight="800">Sequence the processes</text>
+<text x="42" y="156" fill="#d2eee8" font-family="system-ui,sans-serif" font-size="24" font-weight="400">Early steps protect later stages</text>
+<rect x="42" y="176" width="268" height="34" rx="17" fill="#5fd4b4" fill-opacity=".18" stroke="#5fd4b4" stroke-opacity=".6"/>
+<text x="59" y="199" fill="#bff8e8" font-family="system-ui,sans-serif" font-size="15" font-weight="800" letter-spacing="1.2">LITERATURE REVIEW · PUBMED</text>
+<rect x="32" y="250" width="656" height="220" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#b9f7e8" stroke-opacity=".35"/>
+<text x="60" y="284" fill="#9be9d2" font-family="system-ui,sans-serif" font-size="16" font-weight="800" letter-spacing="2.5">KEY FINDINGS</text>
+<circle cx="68" cy="303" r="6" fill="#8fe3ff"/>
+<text x="88" y="311" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">About 22 treatment systems compared in one review</text>
+<circle cx="68" cy="369" r="6" fill="#8fe3ff"/>
+<text x="88" y="377" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Anaerobic then aerobic plus disinfection suggested</text>
+<circle cx="68" cy="435" r="6" fill="#8fe3ff"/>
+<text x="88" y="443" fill="#e4fff7" font-family="system-ui,sans-serif" font-size="22" font-weight="400">Wetlands and filtration performed well overall</text>
+<text x="42" y="512" fill="#8fc8be" font-family="system-ui,sans-serif" font-size="17" font-weight="400">Source: PubMed record 23397178 (greywater treatment review)</text>
+</svg>
+</figure>
+
+      <p>
+        Greywater systems are often designed as treatment trains, which are sequences of processes.
+        One reviewed approach combines anaerobic and aerobic biological treatment with a
+        post-disinfection unit.<sup><a href="#ref-9">9</a></sup> Other trains combine screening,
+        sedimentation, filtration, biological treatment and UV disinfection.
+      </p>
+
+      <p>
+        The order matters. Early physical steps protect later stages from clogging, and disinfection
+        usually comes last.
+      </p>
+
+      <h2 id="comparison">8. Comparison of Main Technology Types</h2>
+
+      <p>
+        The table below summarizes where each technology usually sits in a treatment train and its
+        main limitation.
+      </p>
+
+      <div class="table-wrap">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Technology</th>
+                <th scope="col">Main function</th>
+                <th scope="col">Typical position</th>
+                <th scope="col">Key limitation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Screening and sedimentation</td><td>Removes large debris and settleable solids</td><td>First stage</td><td>Does not remove dissolved pollutants or most microorganisms</td></tr>
+              <tr><td>Filtration</td><td>Removes smaller suspended particles</td><td>Early or intermediate stage</td><td>Can clog without upstream screening</td></tr>
+              <tr><td>Coagulation and electrocoagulation</td><td>Causes particles to clump for removal</td><td>Intermediate stage</td><td>Requires chemical or electrical control and handling of residuals</td></tr>
+              <tr><td>Constructed wetlands</td><td>Biological breakdown of organic matter</td><td>Intermediate or secondary stage</td><td>Needs land area; microbiological performance may be inconsistent</td></tr>
+              <tr><td>Membrane bioreactors</td><td>Biological treatment with membrane separation</td><td>Secondary stage</td><td>Membrane fouling; requires pre-treatment and maintenance</td></tr>
+              <tr><td>Membrane filtration</td><td>Fine separation by pore size</td><td>Late stage or upgrading step</td><td>Fouling; limited removal of dissolved organics without other steps</td></tr>
+              <tr><td>Disinfection (chlorine, ozone, UV)</td><td>Reduces pathogens</td><td>Final stage</td><td>Effectiveness depends on water quality from earlier stages</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="callout">
+        <span class="ico">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9v5M12 17h.01"/><path d="M10.3 3.9L2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        </span>
+        <p>
+          <strong>Important:</strong> Performance figures reported in the literature come from
+          specific studies, systems and conditions. They are not guaranteed results and are not
+          regulatory limits.
+        </p>
+      </div>
+
+      <h2 id="limitations">9. Limitations and Trade-Offs</h2>
+
+      <p>
+        Technologies differ in energy use, space requirements, maintenance needs and sensitivity to
+        variable inflows. Greywater composition changes with household habits and time of day, which
+        can affect performance. Wetlands need land area, and membrane systems require pre-treatment
+        and periodic cleaning.
+      </p>
+
+      <p>
+        Several reviews also note that cost and life-cycle data are limited for some technologies, so
+        comparisons should be treated with caution.<sup><a href="#ref-4">4</a></sup>
+      </p>
+
+      <h2 id="faq">Frequently Asked Questions</h2>
+
+      <div class="faq">
+        <details open>
+          <summary>Is one treatment technology best for all greywater?</summary>
+          <div class="answer">
+            No. The most suitable technology depends on the intended reuse, available space, energy
+            access, maintenance capacity and the characteristics of the greywater itself.
+          </div>
+        </details>
+        <details>
+          <summary>Can greywater be treated without disinfection?</summary>
+          <div class="answer">
+            Some treatment steps reduce microorganisms, but reviews generally indicate that
+            disinfection is needed for many reuse applications. Whether it is required depends on the
+            intended use and applicable guidelines.
+          </div>
+        </details>
+        <details>
+          <summary>Are constructed wetlands enough on their own?</summary>
+          <div class="answer">
+            Wetlands can remove much of the organic matter and suspended solids, but studies indicate
+            they may not consistently meet microbiological standards without a disinfection step.
+          </div>
+        </details>
+      </div>
+
+      <h2 id="conclusion">Conclusion</h2>
+
+      <p>
+        Greywater treatment technologies fall into physical, chemical and biological categories, and
+        most effective systems combine several of them. Physical steps prepare the water, biological
+        and membrane processes remove dissolved and organic pollutants, and disinfection addresses
+        pathogens.
+      </p>
+
+      <p>
+        The right combination depends on the intended use, the site and the level of maintenance
+        available. To understand the water itself before choosing a treatment approach, read
+        <a href="https://www.greywaterinfo.com/articles/greywater-composition-characteristics">greywater composition and characteristics</a>.
+      </p>
+
+      <h2 id="references">References</h2>
+
+      <ol class="references">
+        <li id="ref-1">Greywater treatment technologies: a comprehensive review. <em>International Journal of Environmental Science and Technology</em>, 2023. <a href="https://link.springer.com/content/pdf/10.1007/s13762-023-04940-7.pdf">link.springer.com</a></li>
+        <li id="ref-2">Greywater reuse as a key enabler for improving urban wastewater management. <em>Environmental Science and Ecotechnology</em>, October 2023. <a href="https://doaj.org/article/0212e894791a4bf8b44d6a7e2f6df508">doaj.org</a></li>
+        <li id="ref-3">Wu, B. Membrane-based technology in greywater reclamation: a review, 2019. <a href="https://agris.fao.org/search/en/records/65dfad740f3e94b9e5db418c">agris.fao.org</a></li>
+        <li id="ref-4">Membrane bioreactor technology for greywater treatment: a review. <a href="https://research.itu.edu.tr/en/publications/membrane-bioreactor-technology-for-greywater-treatment-a-review/">research.itu.edu.tr</a></li>
+        <li id="ref-5">Constructed wetlands and disinfection for greywater reuse. PubMed Central. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7362998">pmc.ncbi.nlm.nih.gov</a></li>
+        <li id="ref-6">West Virginia University. <em>Greywater Systems: Technical Overview</em>. <a href="https://actat.wvu.edu/files/d/41aa5643-d4c1-4432-b9c6-04e9d9ce1c7e/greywater-systems-tech-overview.pdf">actat.wvu.edu</a></li>
+        <li id="ref-7">Public Utilities Board, Singapore. <em>Technical Guide for Greywater Recycling</em>, 1st edition, 2014. <a href="https://www.pub.gov.sg/-/media/PUB/PDF/greywaterTech.pdf">pub.gov.sg</a></li>
+        <li id="ref-8">New Mexico State University Cooperative Extension Service. <em>Safe Use of Household Greywater</em>, Guide M-106. <a href="https://pubs.nmsu.edu/_m/M106">pubs.nmsu.edu</a></li>
+        <li id="ref-9">Greywater treatment review. PubMed, record 23397178. <a href="https://pubmed.ncbi.nlm.nih.gov/23397178">pubmed.ncbi.nlm.nih.gov</a></li>
+      </ol>
+
+    </div>
+
+    <div class="article-footer">
+      <div class="share">
+        <span>Share</span>
+        <a href="#" aria-label="Share on X">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1L4.7 21H1.5l7.5-8.6L1.1 3h6.6l4.5 5.6L17.5 3zm-1.1 16.1h1.8L7.7 4.8H5.8l10.6 14.3z"/></svg>
+        </a>
+        <a href="#" aria-label="Share on Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7h-2.5V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg>
+        </a>
+        <a href="#" aria-label="Share on LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.75V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.2 1.45-2.2 2.96V21h-4V9z"/></svg>
+        </a>
+        <a href="#" aria-label="Share by email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.2.3 7.8 5.8 7.8-5.8H4.2zM20 8.2l-8 6-8-6v10.3c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V8.2z"/></svg>
+        </a>
+      </div>
+      <a class="btn btn-outline btn-sm" href="#top">
+        Back to top
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <span class="avatar-lg">GW</span>
+      <div>
+        <h4>Greywater Info Editorial Team</h4>
+        <p>
+          Independent research on household water reuse. We cite standards, building codes and
+          peer-reviewed guidance, and we never sell plumbing systems — so our recommendations stay
+          neutral.
+        </p>
+      </div>
+    </div>
+
+  </article>
+
+  <aside class="toc" aria-label="On this page">
+    <h2>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      On this page
+    </h2>
+    <ol id="tocList">
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#grouping">1. How technologies are grouped</a></li>
+      <li><a href="#physical">2. Physical treatment</a></li>
+      <li><a href="#chemical">3. Chemical treatment</a></li>
+      <li><a href="#biological">4. Biological treatment</a></li>
+      <li><a href="#membrane">5. Membrane-based treatment</a></li>
+      <li><a href="#disinfection">6. Disinfection</a></li>
+      <li><a href="#trains">7. Treatment trains</a></li>
+      <li><a href="#comparison">8. Comparison table</a></li>
+      <li><a href="#limitations">9. Limitations</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#conclusion">Conclusion</a></li>
+      <li><a href="#references">References</a></li>
+    </ol>
+  </aside>
+</div>
+
+<section class="related">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Keep reading</span>
+      <h2>Related guides</h2>
+    </div>
+
+    <div class="grid grid-2">
+
+      <a class="post reveal" href="/articles/sources-of-greywater">
+        <div class="post-thumb is-artwork">
+          <span class="post-tag">Sources</span>
+          <svg class="post-art" viewBox="0 0 640 360" role="img" aria-label="Illustration of a shower, bathroom basin and washing machine sending used water into a shared reuse stream." xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="srcBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#082c38"/>
+                <stop offset=".55" stop-color="#087b79"/>
+                <stop offset="1" stop-color="#073944"/>
+              </linearGradient>
+              <linearGradient id="srcTile" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#eafff9" stop-opacity=".17"/>
+                <stop offset="1" stop-color="#d8fff5" stop-opacity=".07"/>
+              </linearGradient>
+              <linearGradient id="srcWater" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#b9fff0"/>
+                <stop offset="1" stop-color="#74cfff"/>
+              </linearGradient>
+              <filter id="srcGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="18"/>
+              </filter>
+            </defs>
+            <rect width="640" height="360" fill="url(#srcBg)"/>
+            <path d="M0 278c105-39 164 25 274-1s213-45 366-4v87H0Z" fill="#041f2c" opacity=".42"/>
+            <circle cx="318" cy="264" r="92" fill="#60e6cb" opacity=".18" filter="url(#srcGlow)"/>
+            <circle cx="535" cy="44" r="105" fill="#91e9ff" opacity=".1"/>
+            <g fill="none" stroke="#d6fff7" stroke-opacity=".09" stroke-width="1">
+              <path d="M0 60h640M0 100h640M0 140h640M0 180h640"/>
+              <path d="M70 0v235M170 0v235M270 0v235M370 0v235M470 0v235M570 0v235"/>
+            </g>
+
+            <g transform="translate(38 52)">
+              <rect width="174" height="168" rx="20" fill="url(#srcTile)" stroke="#e4fff9" stroke-opacity=".38" stroke-width="1.5"/>
+              <circle cx="87" cy="65" r="43" fill="#cffff4" fill-opacity=".1"/>
+              <g fill="none" stroke="#eafff9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M55 49v-9c0-10 8-18 18-18h26c11 0 20 9 20 20v4"/>
+                <path d="M107 46h16c8 0 14 6 14 14v4"/>
+                <path d="M110 64l-5 8m18-8-5 10m18-8-5 8" stroke="#a9f7e6" stroke-width="3.5"/>
+              </g>
+              <g fill="#b7fff0"><circle cx="105" cy="87" r="3.5"/><circle cx="124" cy="94" r="2.7"/><circle cx="88" cy="99" r="2.7"/></g>
+              <text x="87" y="143" fill="#effffb" font-size="13" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="1.7">SHOWER</text>
+            </g>
+
+            <g transform="translate(233 52)">
+              <rect width="174" height="168" rx="20" fill="url(#srcTile)" stroke="#e4fff9" stroke-opacity=".38" stroke-width="1.5"/>
+              <circle cx="87" cy="65" r="43" fill="#cffff4" fill-opacity=".1"/>
+              <g fill="none" stroke="#eafff9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M52 56h17V43c0-9 7-16 16-16h13"/>
+                <path d="M98 27h17c9 0 16 7 16 16v13"/>
+                <path d="M65 57h68l-8 24c-2 7-8 11-15 11H88c-7 0-13-4-15-11Z"/>
+                <path d="M116 56v-8" stroke="#a9f7e6"/>
+              </g>
+              <path d="M88 101c-5 7-8 11-8 16a8 8 0 0 0 16 0c0-5-3-9-8-16Z" fill="url(#srcWater)"/>
+              <text x="87" y="143" fill="#effffb" font-size="13" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="1.7">BATHROOM</text>
+            </g>
+
+            <g transform="translate(428 52)">
+              <rect width="174" height="168" rx="20" fill="url(#srcTile)" stroke="#e4fff9" stroke-opacity=".38" stroke-width="1.5"/>
+              <circle cx="87" cy="65" r="43" fill="#cffff4" fill-opacity=".1"/>
+              <rect x="57" y="27" width="60" height="76" rx="10" fill="none" stroke="#eafff9" stroke-width="5"/>
+              <path d="M58 44h58" stroke="#eafff9" stroke-width="4"/>
+              <circle cx="87" cy="72" r="20" fill="none" stroke="#a9f7e6" stroke-width="4.5"/>
+              <circle cx="87" cy="72" r="9" fill="#a9f7e6" fill-opacity=".3" stroke="#dffff8" stroke-width="2"/>
+              <circle cx="105" cy="35" r="3" fill="#b7fff0"/>
+              <text x="87" y="143" fill="#effffb" font-size="13" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle" letter-spacing="1.7">LAUNDRY</text>
+            </g>
+
+            <g fill="none" stroke="#a9f7e6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M125 222v24c0 15 25 21 65 21h86c22 0 30 11 44 24"/>
+              <path d="M320 222v69"/>
+              <path d="M515 222v24c0 15-25 21-65 21h-86c-22 0-30 11-44 24"/>
+            </g>
+            <g fill="#bffff1">
+              <circle cx="125" cy="247" r="4"/><circle cx="320" cy="259" r="4"/><circle cx="515" cy="247" r="4"/>
+            </g>
+            <g transform="translate(320 302)">
+              <circle r="31" fill="#bffff1" fill-opacity=".13" stroke="#cffff4" stroke-opacity=".55" stroke-width="1.5"/>
+              <path d="M0-18c-7 11-13 17-13 25a13 13 0 0 0 26 0C13-1 7-7 0-18Z" fill="url(#srcWater)"/>
+              <path d="M-4 8c2 4 5 6 9 6" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round"/>
+            </g>
+            <g fill="#d8fff5" opacity=".8">
+              <circle cx="48" cy="27" r="3"/><circle cx="594" cy="26" r="4"/><circle cx="614" cy="250" r="2.5"/>
+              <circle cx="35" cy="298" r="3"/><circle cx="576" cy="322" r="3.5"/>
+            </g>
+          </svg>
+        </div>
+        <div class="post-body">
+          <h3>Sources of greywater: where it comes from</h3>
+          <p>Showers, bathtubs, sinks, washing machines — and the broader building-code definitions.</p>
+          <div class="post-meta"><span>14 min read</span><i></i><span>Beginner</span></div>
+        </div>
+      </a>
+
+      <a class="post reveal" href="https://www.greywaterinfo.com" style="--d:.07s">
+        <div class="post-thumb is-artwork">
+          <span class="post-tag">Start here</span>
+          <svg class="post-art" viewBox="0 0 640 360" role="img" aria-label="Greywater Info brand droplet with concentric rings and the GREYWATER INFO wordmark." xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="homeBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#082c38"/>
+                <stop offset=".55" stop-color="#0a6b62"/>
+                <stop offset="1" stop-color="#082c38"/>
+              </linearGradient>
+              <linearGradient id="homeDrop" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#d7fff4"/>
+                <stop offset=".5" stop-color="#74dfcb"/>
+                <stop offset="1" stop-color="#26988d"/>
+              </linearGradient>
+              <filter id="homeGlow" x="-60%" y="-60%" width="220%" height="220%">
+                <feGaussianBlur stdDeviation="22"/>
+              </filter>
+            </defs>
+            <rect width="640" height="360" fill="url(#homeBg)"/>
+            <g opacity=".06" stroke="#d9fff7" stroke-width="1" fill="none">
+              <path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640"/>
+              <path d="M60 0v360M160 0v360M260 0v360M360 0v360M460 0v360M560 0v360"/>
+            </g>
+            <circle cx="320" cy="170" r="130" fill="#5fe2c5" opacity=".22" filter="url(#homeGlow)"/>
+            <circle cx="540" cy="60" r="100" fill="#8fe3ff" opacity=".12"/>
+            <circle cx="100" cy="310" r="80" fill="#7de5c4" opacity=".1"/>
+
+            <g fill="none" stroke="#b9f7e8" stroke-width="1.6" opacity=".45">
+              <circle cx="320" cy="170" r="118" stroke-dasharray="3 10"/>
+              <circle cx="320" cy="170" r="88"/>
+              <circle cx="320" cy="170" r="58" stroke-dasharray="4 6"/>
+            </g>
+
+            <path d="M320 82c0 0-56 64-56 104a56 56 0 0 0 112 0c0-40-56-104-56-104z" fill="url(#homeDrop)" stroke="#e4fff7" stroke-width="2.5"/>
+            <path d="M298 178c5-15 14-30 22-40" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".62"/>
+            <path d="M286 202c4 13 15 22 29 22" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+
+            <g class="float-particle" fill="#b9f7e8">
+              <circle cx="265" cy="200" r="4"/>
+              <circle cx="365" cy="188" r="3"/>
+              <circle cx="312" cy="228" r="3.5"/>
+            </g>
+            <g class="float-particle slow" fill="#ffd48a">
+              <circle cx="285" cy="148" r="3"/>
+              <circle cx="352" cy="218" r="2.5"/>
+            </g>
+            <g class="float-particle" fill="#8fe3ff">
+              <circle cx="238" cy="128" r="3"/>
+              <circle cx="400" cy="162" r="4"/>
+              <circle cx="410" cy="252" r="2.5"/>
+              <circle cx="228" cy="272" r="3"/>
+            </g>
+
+            <text x="320" y="312" fill="#eafff9" font-family="system-ui,sans-serif" font-size="14" font-weight="800" letter-spacing="4" text-anchor="middle">GREYWATER INFO</text>
+            <text x="320" y="336" fill="#b5d8d3" font-family="system-ui,sans-serif" font-size="11" letter-spacing="3" text-anchor="middle">START HERE</text>
+          </svg>
+        </div>
+        <div class="post-body">
+          <h3>Greywater Info: the complete introduction</h3>
+          <p>Systems, costs, safety rules and savings — start with the main guide and interactive calculator.</p>
+          <div class="post-meta"><span>Full guide</span><i></i><span>Beginner</span></div>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="cta-band reveal">
+      <div>
+        <h2>The Greywater Starter Guide</h2>
+        <p>
+          A free, no-fluff PDF covering the five safety rules, a parts checklist and a decision
+          tree for choosing your first system.
+        </p>
+      </div>
+      <div>
+        <form class="cta-form" action="#" method="post">
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+          <button class="btn btn-primary" type="submit">
+            Send it to me
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+        <p class="cta-fine">No spam, no selling your data. Unsubscribe in one click.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#fff" d="M12 2.2s7 7.6 7 12.2a7 7 0 0 1-14 0C5 9.8 12 2.2 12 2.2z"/>
+            </svg>
+          </span>
+          <span>Greywater<span style="color:#5fd4b4">Info</span></span>
+        </div>
+        <p class="footer-about">
+          Independent, practical research on reusing household water. We don't sell systems —
+          we help you choose one that fits your home, your climate and your budget.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.8 0 1.2.6 1.2 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.2-2.4 3.2-5.3 0-2.2-1.5-3.8-4.1-3.8-3 0-4.8 2.2-4.8 4.6 0 .9.3 1.5.7 2 .2.2.2.3.1.6l-.2.9c-.1.3-.3.4-.6.2-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.6-6.1 7.2-6.1 3.8 0 6.6 2.7 6.6 6.2 0 4-2.4 7-6 7-1.2 0-2.3-.6-2.7-1.4l-.7 2.7c-.3 1-1 2.2-1.5 3A10 10 0 1 0 12 2z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3.4-.4-5a3 3 0 0 0-2.1-2.1C18.8 4.5 12 4.5 12 4.5s-6.8 0-8.5.4A3 3 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a3 3 0 0 0 2.1 2.1c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a3 3 0 0 0 2.1-2.1c.4-1.6.4-5 .4-5zM9.8 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.8s0 3.5-.1 4.8c0 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2 0-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.5 2.2 15.1 2.2 12s0-3.5.1-4.8c0-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.3a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zm0 10.7a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm6.8-11a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="/#what">Greywater basics</a></li>
+          <li><a href="/#benefits">Benefits</a></li>
+          <li><a href="/#how">How systems work</a></li>
+          <li><a href="/#systems">System types</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="/#calculator">Savings calculator</a></li>
+          <li><a href="#">Parts checklist</a></li>
+          <li><a href="#">Plant safety chart</a></li>
+          <li><a href="#">Soap guide</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/editorial-policy/">Editorial policy</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year">2026</span> Greywater Info. All rights reserved.</p>
+      <nav aria-label="Legal">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/cookies/">Cookies</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var header = document.getElementById('siteHeader');
+  var onScrollHeader = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+  window.addEventListener('scroll', onScrollHeader, { passive: true });
+  onScrollHeader();
+
+  var toggle = document.getElementById('navToggle');
+  document.querySelectorAll('.nav a').forEach(function (a) {
+    a.addEventListener('click', function () { if (toggle) toggle.checked = false; });
+  });
+
+  var progress = document.getElementById('progress');
+  var articleCard = document.querySelector('.article-card');
+
+  function updateProgress() {
+    if (!articleCard || !progress) return;
+    var rect = articleCard.getBoundingClientRect();
+    var start = rect.top + window.scrollY;
+    var total = articleCard.offsetHeight - window.innerHeight * 0.6;
+    var scrolled = window.scrollY - start + window.innerHeight * 0.3;
+    var pct = total > 0 ? (scrolled / total) * 100 : 0;
+    pct = Math.max(0, Math.min(100, pct));
+    progress.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  var showAll = function () { items.forEach(function (el) { el.classList.add('in'); }); };
+
+  if (reduce || !('IntersectionObserver' in window)) {
+    showAll();
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px -60px 0px' });
+    items.forEach(function (el) { io.observe(el); });
+
+    window.addEventListener('load', function () {
+      items.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight) el.classList.add('in');
+      });
+      setTimeout(showAll, 3000);
+    });
+  }
+
+  var tocLinks = Array.prototype.slice.call(document.querySelectorAll('#tocList a'));
+  var headings = tocLinks.map(function (link) {
+    return document.querySelector(link.getAttribute('href'));
+  }).filter(Boolean);
+
+  function setActive() {
+    if (!headings.length) return;
+    var offset = 130;
+    var current = headings[0];
+    headings.forEach(function (h) {
+      if (h.getBoundingClientRect().top <= offset) current = h;
+    });
+    tocLinks.forEach(function (link) {
+      var isActive = link.getAttribute('href') === '#' + current.id;
+      link.classList.toggle('active', isActive);
+    });
+  }
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+
+  if (location.hash) {
+    var target = document.querySelector(location.hash);
+    if (target && target.tagName === 'DETAILS') target.open = true;
+  }
+
+  var yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
